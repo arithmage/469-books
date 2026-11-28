@@ -1,0 +1,1 @@
+{"run": 1, "model": "ngram", "order": 1, "corpus": "real", "fold": 0, "name": "ngram-1", "train_digits": 10257, "test_digits": 1006, "bits": 2916.651, "bits_per_digit": 2.8993}
