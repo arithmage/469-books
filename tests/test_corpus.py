@@ -33,3 +33,14 @@ def test_folds_cover_every_book_once():
     folds = corpus.folds()
     assert len(folds) == corpus.N_FOLDS
     assert sorted(i for f in folds for i in f) == list(range(70))
+
+
+def test_letters_as_digits_spells_out_umlauts():
+    from b469.corpus.controls import letters_as_digits
+    assert letters_as_digits("Abc, z!") == "12326"
+    assert letters_as_digits("Grüße") == letters_as_digits("Gruesse")
+    assert letters_as_digits("Café") == letters_as_digits("Cafe")
+
+
+def test_english_and_german_differ():
+    assert corpus.corpus("english") != corpus.corpus("german")

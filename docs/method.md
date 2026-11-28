@@ -14,7 +14,7 @@ guess.
 
 ## Corpora
 
-Every model runs on six corpora, each with one text per Hellgate book.
+Every model runs on seven corpora, each with one text per Hellgate book.
 
 | corpus | what it is | what it tells |
 |---|---|---|
@@ -23,7 +23,8 @@ Every model runs on six corpora, each with one text per Hellgate book.
 | `reversed` | each book read backwards | a sanity check: order structure, reversed, should score like `real` |
 | `dice` | uniform random digits, same lengths | the floor: nothing to learn |
 | `dedup` | `real` minus every block of 40+ digits already seen in an earlier book | how much of the score is copying of long blocks |
-| `positive` | English (Alice, chapters I-II) as a=1 ... z=26, no separators, cut to the same lengths | what a real language in this alphabet scores |
+| `english` | English (Alice, chapters I-II) as a=1 ... z=26, no separators, cut to the same lengths | what a real language in this alphabet scores |
+| `german` | the same chapters in German, written the same way (ä, ö, ü, ß as ae, oe, ue, ss) | whether that score holds for a second language |
 
 All random choices are seeded, so every corpus is the same on every machine.
 
@@ -50,7 +51,7 @@ they trust contexts seen only once or twice. This is visible on `shuffled` early
 
 The 70 books are split once into 10 fixed folds of 7 books. A run trains one model on 9 folds of
 one corpus and scores the 10th. The plan (`b469.stages.experiments.plan`) lists all
-12 + 9 model settings × 6 corpora × 10 folds = 1260 runs: every n-gram order first, then the
+12 + 9 model settings × 7 corpora × 10 folds = 1470 runs: every n-gram order first, then the
 GRUs one seed at a time. Each run appends one line to `results/runs/runs.jsonl`.
 
 ## Generated books
