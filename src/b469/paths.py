@@ -1,0 +1,11 @@
+"""Where every file of the project lives."""
+
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+DATA = ROOT / "data"
+READ = ROOT / "library" / "read.json"
+WRITTEN = ROOT / "library" / "written.json"
+CURVE = ROOT / "results" / "reading" / "curve.jsonl"
+RUNS = ROOT / "results" / "runs" / "runs.jsonl"
+SUMMARY = ROOT / "results" / "SUMMARY.md"
