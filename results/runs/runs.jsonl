@@ -2,3 +2,4 @@
 {"run": 2, "model": "ngram", "order": 1, "corpus": "real", "fold": 1, "name": "ngram-1", "train_digits": 10206, "test_digits": 1057, "bits": 3085.7184, "bits_per_digit": 2.9193}
 {"run": 3, "model": "ngram", "order": 1, "corpus": "real", "fold": 2, "name": "ngram-1", "train_digits": 10257, "test_digits": 1006, "bits": 2915.4692, "bits_per_digit": 2.8981}
 {"run": 4, "model": "ngram", "order": 1, "corpus": "real", "fold": 3, "name": "ngram-1", "train_digits": 10238, "test_digits": 1025, "bits": 3029.1079, "bits_per_digit": 2.9552}
+{"run": 5, "model": "ngram", "order": 1, "corpus": "real", "fold": 4, "name": "ngram-1", "train_digits": 10036, "test_digits": 1227, "bits": 3668.0024, "bits_per_digit": 2.9894}
