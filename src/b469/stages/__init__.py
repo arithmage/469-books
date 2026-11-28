@@ -1,0 +1,14 @@
+"""The two stages of the project. Each step returns the PR it makes."""
+
+from . import experiments, reading
+from .. import corpus, library
+
+
+def next_step():
+    """Do the next step of the project; return its PR as a dict, or None when all are done."""
+    if len(library.books_read()) < len(corpus.hellgate()):
+        return reading.step()
+    return experiments.step()
+
+
+__all__ = ["experiments", "next_step", "reading"]
