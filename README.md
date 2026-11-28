@@ -7,7 +7,7 @@ Can a model that knows nothing learn to write 469, the bonelord language of Tibi
 Ab'Dendriel, are the only long texts in it, and no one has shown a reading of them. This
 repository does not try to decode them. It lets models read the books, measures how well they
 predict text they have not seen, and has them write new books in what they learned. Every model
-also runs on control texts (shuffled digits, random digits, English written as digits), so each
+also runs on control texts (shuffled digits, random digits, English and German written as digits), so each
 number can be read against something.
 
 **Current results: [`results/SUMMARY.md`](results/SUMMARY.md).**
@@ -26,7 +26,7 @@ repeated blocks is also very predictable. The controls are there to tell these a
 1. **Reading** (70 steps). The model starts empty and reads one Hellgate book per step. Each book
    is scored *before* the model reads it, so the curve shows how much each new book was already
    predictable from the ones before. After reading, the model writes one new book.
-2. **Experiments** (1260 runs). Each run trains one model (n-gram orders 1 to 12, or a small GRU)
+2. **Experiments** (1470 runs). Each run trains one model (n-gram orders 1 to 12, or a small GRU)
    on 9 of 10 folds of one corpus and scores it on the held-out fold. Each run writes one book.
 
 Details: [`docs/method.md`](docs/method.md).
@@ -34,7 +34,7 @@ Details: [`docs/method.md`](docs/method.md).
 ## Layout
 
 ```
-data/        fixed inputs: the 70 Hellgate books and the English control text
+data/        fixed inputs: the 70 Hellgate books and the English and German control texts
 library/     read.json: Hellgate books read so far; written.json: books the models wrote
 results/     reading/curve.jsonl, runs/runs.jsonl (append only) and SUMMARY.md (generated)
 docs/        method.md

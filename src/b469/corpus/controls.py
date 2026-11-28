@@ -6,6 +6,7 @@ runs on.
 """
 
 import random
+import unicodedata
 from functools import cache
 
 from ..paths import DATA
@@ -20,8 +21,10 @@ DESCRIPTIONS = {
     "dice": "uniform random digits: nothing to learn",
     "dedup": f"the Hellgate books minus every block of {DEDUP_MIN}+ digits already seen "
              "in an earlier book: what is left once copying is removed",
-    "positive": "English (Alice, chapters I-II) written as a=1 ... z=26 with no separators: "
-                "a real language in the same alphabet",
+    "english": "English (Alice, chapters I-II) written as a=1 ... z=26 with no separators: "
+               "a real language in the same alphabet",
+    "german": "the same two chapters in German (ae, oe, ue, ss for the umlauts and eszett), "
+              "written the same way: a second real language",
 }
 CORPORA = tuple(DESCRIPTIONS)
 
@@ -62,9 +65,23 @@ def _dedup():
     return out
 
 
-def _positive():
-    raw = (DATA / "alice-chapter-1-2.txt").read_text()
-    digits = "".join(str(ord(c) - 96) for c in raw.lower() if "a" <= c <= "z")
+UMLAUTS = {"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss"}
+
+
+def letters_as_digits(text):
+    """Write a text as digits, a=1 ... z=26, dropping everything but letters.
+
+    German umlauts and eszett become ae, oe, ue and ss; other accents are dropped.
+    """
+    text = text.lower()
+    for letter, spelled in UMLAUTS.items():
+        text = text.replace(letter, spelled)
+    text = unicodedata.normalize("NFKD", text)
+    return "".join(str(ord(c) - 96) for c in text if "a" <= c <= "z")
+
+
+def _language(filename):
+    digits = letters_as_digits((DATA / filename).read_text())
     out, pos = [], 0
     for t in texts():
         out.append(digits[pos:pos + len(t)])
@@ -78,7 +95,8 @@ _BUILDERS = {
     "reversed": lambda: [t[::-1] for t in texts()],
     "dice": _dice,
     "dedup": _dedup,
-    "positive": _positive,
+    "english": lambda: _language("alice-chapter-1-2.txt"),
+    "german": lambda: _language("alice-german-chapter-1-2.txt"),
 }
 
 
