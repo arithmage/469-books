@@ -81,7 +81,7 @@ Books read: 70/70. Each book is scored by `ngram-6` before the model reads it.
 
 ## Stage 2: experiments
 
-Runs done: 528/1470. Bits per digit on held-out folds, pooled over the folds done so far (count in brackets).
+Runs done: 529/1470. Bits per digit on held-out folds, pooled over the folds done so far (count in brackets).
 
 | model | real | shuffled | reversed | dice | dedup | english | german |
 |---|---|---|---|---|---|---|---|
@@ -92,4 +92,4 @@ Runs done: 528/1470. Bits per digit on held-out folds, pooled over the folds don
 | ngram-5 | 0.6785 (10) | 4.1025 (10) | 0.6796 (10) | 4.1495 (10) | 1.3831 (10) | 2.1532 (10) | 2.2152 (10) |
 | ngram-6 | 0.6102 (10) | 4.1155 (10) | 0.6128 (10) | 4.1565 (10) | 1.3594 (10) | 2.2378 (10) | 2.3276 (10) |
 | ngram-7 | 0.5824 (10) | 4.1173 (10) | 0.5860 (10) | 4.1572 (10) | 1.3690 (10) | 2.3422 (10) | 2.4335 (10) |
-| ngram-8 | 0.5704 (10) | 4.1177 (10) | 0.5764 (10) | 4.1514 (8) |  |  |  |
+| ngram-8 | 0.5704 (10) | 4.1177 (10) | 0.5764 (10) | 4.1525 (9) |  |  |  |
