@@ -497,3 +497,4 @@
 {"run": 497, "model": "ngram", "order": 8, "corpus": "real", "fold": 6, "name": "ngram-8", "train_digits": 9998, "test_digits": 1265, "bits": 784.4569, "bits_per_digit": 0.6201}
 {"run": 498, "model": "ngram", "order": 8, "corpus": "real", "fold": 7, "name": "ngram-8", "train_digits": 10168, "test_digits": 1095, "bits": 590.9962, "bits_per_digit": 0.5397}
 {"run": 499, "model": "ngram", "order": 8, "corpus": "real", "fold": 8, "name": "ngram-8", "train_digits": 9885, "test_digits": 1378, "bits": 369.3576, "bits_per_digit": 0.268}
+{"run": 500, "model": "ngram", "order": 8, "corpus": "real", "fold": 9, "name": "ngram-8", "train_digits": 10044, "test_digits": 1219, "bits": 858.9089, "bits_per_digit": 0.7046}
