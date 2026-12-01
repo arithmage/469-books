@@ -402,3 +402,4 @@
 {"run": 402, "model": "ngram", "order": 6, "corpus": "english", "fold": 1, "name": "ngram-6", "train_digits": 10206, "test_digits": 1057, "bits": 2445.8231, "bits_per_digit": 2.3139}
 {"run": 403, "model": "ngram", "order": 6, "corpus": "english", "fold": 2, "name": "ngram-6", "train_digits": 10257, "test_digits": 1006, "bits": 2229.4944, "bits_per_digit": 2.2162}
 {"run": 404, "model": "ngram", "order": 6, "corpus": "english", "fold": 3, "name": "ngram-6", "train_digits": 10238, "test_digits": 1025, "bits": 2268.6731, "bits_per_digit": 2.2133}
+{"run": 405, "model": "ngram", "order": 6, "corpus": "english", "fold": 4, "name": "ngram-6", "train_digits": 10036, "test_digits": 1227, "bits": 2701.6616, "bits_per_digit": 2.2018}
