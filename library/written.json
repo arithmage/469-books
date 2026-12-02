@@ -6388,5 +6388,14 @@
     "model": "ngram-10",
     "corpus": "real",
     "run": 640
+  },
+  {
+    "id": 711,
+    "title": "7348676156",
+    "text": "17225919087354595451010484831276111",
+    "digits": 35,
+    "model": "ngram-10",
+    "corpus": "shuffled",
+    "run": 641
   }
 ]
