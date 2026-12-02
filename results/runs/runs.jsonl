@@ -545,3 +545,4 @@
 {"run": 545, "model": "ngram", "order": 8, "corpus": "english", "fold": 4, "name": "ngram-8", "train_digits": 10036, "test_digits": 1227, "bits": 2939.6708, "bits_per_digit": 2.3958}
 {"run": 546, "model": "ngram", "order": 8, "corpus": "english", "fold": 5, "name": "ngram-8", "train_digits": 10278, "test_digits": 985, "bits": 2376.67, "bits_per_digit": 2.4129}
 {"run": 547, "model": "ngram", "order": 8, "corpus": "english", "fold": 6, "name": "ngram-8", "train_digits": 9998, "test_digits": 1265, "bits": 3471.4018, "bits_per_digit": 2.7442}
+{"run": 548, "model": "ngram", "order": 8, "corpus": "english", "fold": 7, "name": "ngram-8", "train_digits": 10168, "test_digits": 1095, "bits": 2479.8399, "bits_per_digit": 2.2647}
