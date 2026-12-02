@@ -6118,5 +6118,14 @@
     "model": "ngram-9",
     "corpus": "dedup",
     "run": 610
+  },
+  {
+    "id": 681,
+    "title": "2303672727",
+    "text": "22520182154152314415231420851812292",
+    "digits": 35,
+    "model": "ngram-9",
+    "corpus": "english",
+    "run": 611
   }
 ]
