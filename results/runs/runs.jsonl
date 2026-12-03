@@ -765,3 +765,4 @@
 {"run": 765, "model": "ngram", "order": 11, "corpus": "german", "fold": 4, "name": "ngram-11", "train_digits": 10036, "test_digits": 1227, "bits": 3319.1301, "bits_per_digit": 2.7051}
 {"run": 766, "model": "ngram", "order": 11, "corpus": "german", "fold": 5, "name": "ngram-11", "train_digits": 10278, "test_digits": 985, "bits": 2570.3124, "bits_per_digit": 2.6095}
 {"run": 767, "model": "ngram", "order": 11, "corpus": "german", "fold": 6, "name": "ngram-11", "train_digits": 9998, "test_digits": 1265, "bits": 3433.153, "bits_per_digit": 2.714}
+{"run": 768, "model": "ngram", "order": 11, "corpus": "german", "fold": 7, "name": "ngram-11", "train_digits": 10168, "test_digits": 1095, "bits": 3004.2732, "bits_per_digit": 2.7436}
