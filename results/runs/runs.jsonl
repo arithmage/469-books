@@ -838,3 +838,4 @@
 {"run": 838, "model": "ngram", "order": 12, "corpus": "german", "fold": 7, "name": "ngram-12", "train_digits": 10168, "test_digits": 1095, "bits": 3022.7092, "bits_per_digit": 2.7605}
 {"run": 839, "model": "ngram", "order": 12, "corpus": "german", "fold": 8, "name": "ngram-12", "train_digits": 9885, "test_digits": 1378, "bits": 3591.4838, "bits_per_digit": 2.6063}
 {"run": 840, "model": "ngram", "order": 12, "corpus": "german", "fold": 9, "name": "ngram-12", "train_digits": 10044, "test_digits": 1219, "bits": 3042.4281, "bits_per_digit": 2.4958}
+{"run": 841, "model": "gru", "hidden": 32, "seed": 0, "corpus": "real", "fold": 0, "name": "gru-32-s0", "train_digits": 10257, "test_digits": 1006, "bits": 1365.8667, "bits_per_digit": 1.3577, "epochs": 52}
