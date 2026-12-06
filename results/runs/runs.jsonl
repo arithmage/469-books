@@ -1312,3 +1312,4 @@
 {"run": 1312, "model": "gru", "hidden": 32, "seed": 2, "corpus": "english", "fold": 1, "name": "gru-32-s2", "train_digits": 10206, "test_digits": 1057, "bits": 2348.1539, "bits_per_digit": 2.2215, "epochs": 21}
 {"run": 1313, "model": "gru", "hidden": 32, "seed": 2, "corpus": "english", "fold": 2, "name": "gru-32-s2", "train_digits": 10257, "test_digits": 1006, "bits": 2145.8368, "bits_per_digit": 2.133, "epochs": 25}
 {"run": 1314, "model": "gru", "hidden": 32, "seed": 2, "corpus": "english", "fold": 3, "name": "gru-32-s2", "train_digits": 10238, "test_digits": 1025, "bits": 2201.4862, "bits_per_digit": 2.1478, "epochs": 33}
+{"run": 1315, "model": "gru", "hidden": 32, "seed": 2, "corpus": "english", "fold": 4, "name": "gru-32-s2", "train_digits": 10036, "test_digits": 1227, "bits": 2614.3845, "bits_per_digit": 2.1307, "epochs": 22}
