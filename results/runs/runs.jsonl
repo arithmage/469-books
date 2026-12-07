@@ -1392,3 +1392,4 @@
 {"run": 1392, "model": "gru", "hidden": 64, "seed": 2, "corpus": "german", "fold": 1, "name": "gru-64-s2", "train_digits": 10206, "test_digits": 1057, "bits": 2228.0611, "bits_per_digit": 2.1079, "epochs": 17}
 {"run": 1393, "model": "gru", "hidden": 64, "seed": 2, "corpus": "german", "fold": 2, "name": "gru-64-s2", "train_digits": 10257, "test_digits": 1006, "bits": 2103.2873, "bits_per_digit": 2.0907, "epochs": 19}
 {"run": 1394, "model": "gru", "hidden": 64, "seed": 2, "corpus": "german", "fold": 3, "name": "gru-64-s2", "train_digits": 10238, "test_digits": 1025, "bits": 2169.9049, "bits_per_digit": 2.117, "epochs": 24}
+{"run": 1395, "model": "gru", "hidden": 64, "seed": 2, "corpus": "german", "fold": 4, "name": "gru-64-s2", "train_digits": 10036, "test_digits": 1227, "bits": 2555.2111, "bits_per_digit": 2.0825, "epochs": 22}
