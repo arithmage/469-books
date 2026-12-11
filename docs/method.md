@@ -126,6 +126,63 @@ The numbers are in `results/SUMMARY.md`; this is how each prediction came out.
 3. **Held.** `real` scores 0.57 (`ngram-9`) and `collage` at best 2.24 (GRU): the order in
    which the pieces were pasted is far more predictable than random pasting.
 
+## Stage 4: searching the calculator for the rest
+
+About 35% of the digits (the `residual`) are not in the four numbers, and stage 2 shows they are
+far from random. Stage 4 asks whether the same calculator explains them too. It is a search, so
+it is easy to find something by chance; these rules were written, and committed, before the
+search below was run. A rough prototype had already been run (forward chains of up to 5 keys
+after typing 1, with no 10-digit piece found in the uncovered stretches; and the near-match count
+of test B on stretches that were not grouped), so the predictions below are informed by it.
+
+Terms. A *stretch* is a maximal run of uncovered digits inside one book. Two stretches of 10+
+digits that share a piece of 10 digits are the same *block*; each block counts once, through its
+longest stretch, so a block repeated in 14 books does not weigh 14 times.
+
+### Test A: other numbers on the same calculator (`b469 search`)
+
+Every number the calculator can show along a chain of keys: 19 keys (sin, cos, tan, their
+inverses, sinh, cosh, tanh, ln, log, e^x, 10^x, x², x³, √x, 1/x, dms and its inverse) in degree,
+radian and grad mode, rounded to a display of 32 or 33 digits after every key; chains of up to
+5 keys after typing 1 and of up to 3 keys after typing 0 to 100. A number *finds* uncovered digits
+when a piece of 12+ of its digits appears in a book and covers digits the four numbers do not.
+The control is the same number of random numbers of the same lengths.
+
+A number counts as a source only if all three hold: it finds 8+ uncovered digits; it finds
+uncovered digits both in the odd-numbered and in the even-numbered books (the same search,
+confirmed on books it was not required to fit); and it finds more than every number of the
+random control. Numbers that pass are listed; none is chosen by hand.
+
+### Test B: hand edits of the four numbers
+
+For each block, the closest pair of 10-digit windows, one from the block and one from the four
+numbers, by number of different digits (Hamming distance). Count the blocks within 4 changes.
+Controls: 1000 sets of four random 33-digit numbers and 1000 shuffles of the four numbers'
+digits (same digit counts), each scored the same way; p = (1 + sets at least as good) / 1001.
+
+Then the kind of change, over those near matches: the share of changed digits that are
+neighbours on a calculator keypad (7 8 9 / 4 5 6 / 1 2 3 / 0, horizontally or vertically) and the
+share that differ by 1. The same shares over the near matches of the random sets are the baseline.
+
+### Test C: short pieces
+
+The share of uncovered digits inside a piece of 3 digits found in the four numbers, against the
+same 1000 random sets and 1000 shuffles. Stretches are scored one by one, not joined. The test is
+biased against the four numbers, since by construction no stretch holds 4 of their digits in a
+row.
+
+### Predictions
+
+1. Test A: no number passes. The rest of the books does not come from another number of this
+   calculator along short chains.
+2. Test B: more blocks lie within 4 changes of the four numbers than in any random set or shuffle
+   (p ≤ 0.01). The changes are not typing slips: the keypad-neighbour and off-by-one shares are
+   no higher than in the random near matches.
+3. Test C: no clear excess of 3-digit pieces (p > 0.05).
+
+If 2 holds, much of the rest is the four numbers altered on purpose, digit by digit. If 1 fails,
+the passing numbers are a second source and the coverage test of stage 3 is repeated with them.
+
 ## Generated books
 
 After each step the trained model writes one book of a length drawn from the Hellgate book
