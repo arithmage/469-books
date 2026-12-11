@@ -263,6 +263,33 @@ number, such as those a real calculator with another precision would show.
 4. Test D: no trend along the reading order (|rho| < 0.3) and no third of the books with a
    calculator share more than 5 points from the others.
 
+### Results
+
+The numbers are in `results/SUMMARY.md` and `results/assembly/assembly.json`.
+
+1. **Held.** The bigram scores 2.14 bits per token against 7.34 for the unigram, a gain of 5.2
+   bits, while the shuffled tokens lose 0.49. Part of this is the copying of long blocks
+   between books (stage 2, `dedup`). An exploratory check, made after the results, on the tokens
+   of `dedup` still gives a gain of 2.1 bits, so the order is not only whole-block copying.
+2. **Held.** 360 distinct tokens (146 calculator pieces, 214 raw runs), 174 of them for 90% of
+   the stream, and 7.6 bits per token, against 26 and 4.2 for English letters. With this
+   cutting rule the pieces do not behave as a letter substitution. A different cutting rule
+   could still give a smaller alphabet, so this does not rule out every cipher.
+3. **Half held.** Repeated pieces cover 76.2% of the uncovered digits, but the control covers
+   37.3% on average (best 41.6%), not 10%: 4-digit pieces repeat across books often by chance.
+   The excess over the control is large, so the rest looks like a collage too.
+4. **Held.** rho = 0.08 along the reading order; the calculator share is 64.7%, 66.2% and 63.5%
+   in the first, middle and last third of the books.
+
+Test E: the only continuations seen in 3+ places are joins to another piece. For example, ln
+stops after `9118003646` and the book goes on with `889521`, a piece of tan, in 16 places. The
+same holds for the tan variants of stage 4. No number shows another ending, so the data give no
+sign of a calculator with a different precision.
+
+What this leaves: the books are pieces cut from the four numbers and from a second set of
+repeated blocks, pasted in an order that repeats across books. That order is the only part
+that could carry a message, and the tests here cannot say whether it does.
+
 ## Generated books
 
 After each step the trained model writes one book of a length drawn from the Hellgate book

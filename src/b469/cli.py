@@ -1,4 +1,4 @@
-"""Command line: b469 next | status | summary | rebuild | run N | calculator | search."""
+"""Command line: b469 next | status | summary | rebuild | run N | calculator | search | assembly."""
 
 import argparse
 import json
@@ -22,6 +22,7 @@ def main(argv=None):
     s = sub.add_parser("search", help="run the calculator search (stage 4) and regenerate the summary")
     s.add_argument("tests", nargs="*", default=["pieces", "edits", "forward"],
                    help="which tests: pieces, edits, forward (needs --extra search)")
+    sub.add_parser("assembly", help="run the assembly tests (stage 5) and regenerate the summary")
     args = p.parse_args(argv)
 
     if args.cmd == "next":
@@ -50,6 +51,10 @@ def main(argv=None):
         result = stages.search.run(tuple(args.tests))
         summary.write()
         print(json.dumps(result, indent=2))
+    elif args.cmd == "assembly":
+        result = stages.assembly.run()
+        summary.write()
+        print(json.dumps({k: v for k, v in result.items() if k != "tails"}, indent=2))
     elif args.cmd == "run":
         row, _ = experiments.execute(experiments.plan()[args.index - 1])
         print(f"run {args.index}: {row['name']} on {row['corpus']}, fold {row['fold'] + 1}: "
