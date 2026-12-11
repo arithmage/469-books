@@ -1468,3 +1468,423 @@
 {"run": 1468, "model": "gru", "hidden": 128, "seed": 2, "corpus": "german", "fold": 7, "name": "gru-128-s2", "train_digits": 10168, "test_digits": 1095, "bits": 2336.0581, "bits_per_digit": 2.1334, "epochs": 11}
 {"run": 1469, "model": "gru", "hidden": 128, "seed": 2, "corpus": "german", "fold": 8, "name": "gru-128-s2", "train_digits": 9885, "test_digits": 1378, "bits": 2860.9239, "bits_per_digit": 2.0761, "epochs": 14}
 {"run": 1470, "model": "gru", "hidden": 128, "seed": 2, "corpus": "german", "fold": 9, "name": "gru-128-s2", "train_digits": 10044, "test_digits": 1219, "bits": 2508.8277, "bits_per_digit": 2.0581, "epochs": 16}
+{"run": 1471, "model": "ngram", "order": 1, "corpus": "residual", "fold": 0, "name": "ngram-1", "train_digits": 3620, "test_digits": 341, "bits": 1005.2812, "bits_per_digit": 2.948}
+{"run": 1472, "model": "ngram", "order": 1, "corpus": "residual", "fold": 1, "name": "ngram-1", "train_digits": 3595, "test_digits": 366, "bits": 1082.8262, "bits_per_digit": 2.9585}
+{"run": 1473, "model": "ngram", "order": 1, "corpus": "residual", "fold": 2, "name": "ngram-1", "train_digits": 3568, "test_digits": 393, "bits": 1144.8666, "bits_per_digit": 2.9131}
+{"run": 1474, "model": "ngram", "order": 1, "corpus": "residual", "fold": 3, "name": "ngram-1", "train_digits": 3672, "test_digits": 289, "bits": 864.8327, "bits_per_digit": 2.9925}
+{"run": 1475, "model": "ngram", "order": 1, "corpus": "residual", "fold": 4, "name": "ngram-1", "train_digits": 3507, "test_digits": 454, "bits": 1337.768, "bits_per_digit": 2.9466}
+{"run": 1476, "model": "ngram", "order": 1, "corpus": "residual", "fold": 5, "name": "ngram-1", "train_digits": 3604, "test_digits": 357, "bits": 1046.8048, "bits_per_digit": 2.9322}
+{"run": 1477, "model": "ngram", "order": 1, "corpus": "residual", "fold": 6, "name": "ngram-1", "train_digits": 3502, "test_digits": 459, "bits": 1351.4181, "bits_per_digit": 2.9443}
+{"run": 1478, "model": "ngram", "order": 1, "corpus": "residual", "fold": 7, "name": "ngram-1", "train_digits": 3561, "test_digits": 400, "bits": 1182.785, "bits_per_digit": 2.957}
+{"run": 1479, "model": "ngram", "order": 1, "corpus": "residual", "fold": 8, "name": "ngram-1", "train_digits": 3484, "test_digits": 477, "bits": 1395.8221, "bits_per_digit": 2.9263}
+{"run": 1480, "model": "ngram", "order": 1, "corpus": "residual", "fold": 9, "name": "ngram-1", "train_digits": 3536, "test_digits": 425, "bits": 1254.879, "bits_per_digit": 2.9527}
+{"run": 1481, "model": "ngram", "order": 1, "corpus": "collage", "fold": 0, "name": "ngram-1", "train_digits": 10257, "test_digits": 1006, "bits": 3118.474, "bits_per_digit": 3.0999}
+{"run": 1482, "model": "ngram", "order": 1, "corpus": "collage", "fold": 1, "name": "ngram-1", "train_digits": 10206, "test_digits": 1057, "bits": 3262.9663, "bits_per_digit": 3.087}
+{"run": 1483, "model": "ngram", "order": 1, "corpus": "collage", "fold": 2, "name": "ngram-1", "train_digits": 10257, "test_digits": 1006, "bits": 3112.2572, "bits_per_digit": 3.0937}
+{"run": 1484, "model": "ngram", "order": 1, "corpus": "collage", "fold": 3, "name": "ngram-1", "train_digits": 10238, "test_digits": 1025, "bits": 3176.0169, "bits_per_digit": 3.0986}
+{"run": 1485, "model": "ngram", "order": 1, "corpus": "collage", "fold": 4, "name": "ngram-1", "train_digits": 10036, "test_digits": 1227, "bits": 3849.0521, "bits_per_digit": 3.137}
+{"run": 1486, "model": "ngram", "order": 1, "corpus": "collage", "fold": 5, "name": "ngram-1", "train_digits": 10278, "test_digits": 985, "bits": 2985.5147, "bits_per_digit": 3.031}
+{"run": 1487, "model": "ngram", "order": 1, "corpus": "collage", "fold": 6, "name": "ngram-1", "train_digits": 9998, "test_digits": 1265, "bits": 3894.689, "bits_per_digit": 3.0788}
+{"run": 1488, "model": "ngram", "order": 1, "corpus": "collage", "fold": 7, "name": "ngram-1", "train_digits": 10168, "test_digits": 1095, "bits": 3393.473, "bits_per_digit": 3.0991}
+{"run": 1489, "model": "ngram", "order": 1, "corpus": "collage", "fold": 8, "name": "ngram-1", "train_digits": 9885, "test_digits": 1378, "bits": 4258.4425, "bits_per_digit": 3.0903}
+{"run": 1490, "model": "ngram", "order": 1, "corpus": "collage", "fold": 9, "name": "ngram-1", "train_digits": 10044, "test_digits": 1219, "bits": 3794.0653, "bits_per_digit": 3.1124}
+{"run": 1491, "model": "ngram", "order": 2, "corpus": "residual", "fold": 0, "name": "ngram-2", "train_digits": 3620, "test_digits": 341, "bits": 810.4295, "bits_per_digit": 2.3766}
+{"run": 1492, "model": "ngram", "order": 2, "corpus": "residual", "fold": 1, "name": "ngram-2", "train_digits": 3595, "test_digits": 366, "bits": 720.0504, "bits_per_digit": 1.9674}
+{"run": 1493, "model": "ngram", "order": 2, "corpus": "residual", "fold": 2, "name": "ngram-2", "train_digits": 3568, "test_digits": 393, "bits": 1018.1216, "bits_per_digit": 2.5906}
+{"run": 1494, "model": "ngram", "order": 2, "corpus": "residual", "fold": 3, "name": "ngram-2", "train_digits": 3672, "test_digits": 289, "bits": 652.7957, "bits_per_digit": 2.2588}
+{"run": 1495, "model": "ngram", "order": 2, "corpus": "residual", "fold": 4, "name": "ngram-2", "train_digits": 3507, "test_digits": 454, "bits": 903.4498, "bits_per_digit": 1.99}
+{"run": 1496, "model": "ngram", "order": 2, "corpus": "residual", "fold": 5, "name": "ngram-2", "train_digits": 3604, "test_digits": 357, "bits": 729.7038, "bits_per_digit": 2.044}
+{"run": 1497, "model": "ngram", "order": 2, "corpus": "residual", "fold": 6, "name": "ngram-2", "train_digits": 3502, "test_digits": 459, "bits": 1037.3579, "bits_per_digit": 2.26}
+{"run": 1498, "model": "ngram", "order": 2, "corpus": "residual", "fold": 7, "name": "ngram-2", "train_digits": 3561, "test_digits": 400, "bits": 815.208, "bits_per_digit": 2.038}
+{"run": 1499, "model": "ngram", "order": 2, "corpus": "residual", "fold": 8, "name": "ngram-2", "train_digits": 3484, "test_digits": 477, "bits": 949.4917, "bits_per_digit": 1.9905}
+{"run": 1500, "model": "ngram", "order": 2, "corpus": "residual", "fold": 9, "name": "ngram-2", "train_digits": 3536, "test_digits": 425, "bits": 913.7502, "bits_per_digit": 2.15}
+{"run": 1501, "model": "ngram", "order": 2, "corpus": "collage", "fold": 0, "name": "ngram-2", "train_digits": 10257, "test_digits": 1006, "bits": 2568.3517, "bits_per_digit": 2.553}
+{"run": 1502, "model": "ngram", "order": 2, "corpus": "collage", "fold": 1, "name": "ngram-2", "train_digits": 10206, "test_digits": 1057, "bits": 2624.5429, "bits_per_digit": 2.483}
+{"run": 1503, "model": "ngram", "order": 2, "corpus": "collage", "fold": 2, "name": "ngram-2", "train_digits": 10257, "test_digits": 1006, "bits": 2654.9478, "bits_per_digit": 2.6391}
+{"run": 1504, "model": "ngram", "order": 2, "corpus": "collage", "fold": 3, "name": "ngram-2", "train_digits": 10238, "test_digits": 1025, "bits": 2580.5005, "bits_per_digit": 2.5176}
+{"run": 1505, "model": "ngram", "order": 2, "corpus": "collage", "fold": 4, "name": "ngram-2", "train_digits": 10036, "test_digits": 1227, "bits": 3119.2575, "bits_per_digit": 2.5422}
+{"run": 1506, "model": "ngram", "order": 2, "corpus": "collage", "fold": 5, "name": "ngram-2", "train_digits": 10278, "test_digits": 985, "bits": 2446.9085, "bits_per_digit": 2.4842}
+{"run": 1507, "model": "ngram", "order": 2, "corpus": "collage", "fold": 6, "name": "ngram-2", "train_digits": 9998, "test_digits": 1265, "bits": 3173.6399, "bits_per_digit": 2.5088}
+{"run": 1508, "model": "ngram", "order": 2, "corpus": "collage", "fold": 7, "name": "ngram-2", "train_digits": 10168, "test_digits": 1095, "bits": 2751.5679, "bits_per_digit": 2.5128}
+{"run": 1509, "model": "ngram", "order": 2, "corpus": "collage", "fold": 8, "name": "ngram-2", "train_digits": 9885, "test_digits": 1378, "bits": 3472.8196, "bits_per_digit": 2.5202}
+{"run": 1510, "model": "ngram", "order": 2, "corpus": "collage", "fold": 9, "name": "ngram-2", "train_digits": 10044, "test_digits": 1219, "bits": 3042.6832, "bits_per_digit": 2.496}
+{"run": 1511, "model": "ngram", "order": 3, "corpus": "residual", "fold": 0, "name": "ngram-3", "train_digits": 3620, "test_digits": 341, "bits": 666.5913, "bits_per_digit": 1.9548}
+{"run": 1512, "model": "ngram", "order": 3, "corpus": "residual", "fold": 1, "name": "ngram-3", "train_digits": 3595, "test_digits": 366, "bits": 381.1475, "bits_per_digit": 1.0414}
+{"run": 1513, "model": "ngram", "order": 3, "corpus": "residual", "fold": 2, "name": "ngram-3", "train_digits": 3568, "test_digits": 393, "bits": 827.466, "bits_per_digit": 2.1055}
+{"run": 1514, "model": "ngram", "order": 3, "corpus": "residual", "fold": 3, "name": "ngram-3", "train_digits": 3672, "test_digits": 289, "bits": 331.8894, "bits_per_digit": 1.1484}
+{"run": 1515, "model": "ngram", "order": 3, "corpus": "residual", "fold": 4, "name": "ngram-3", "train_digits": 3507, "test_digits": 454, "bits": 537.3581, "bits_per_digit": 1.1836}
+{"run": 1516, "model": "ngram", "order": 3, "corpus": "residual", "fold": 5, "name": "ngram-3", "train_digits": 3604, "test_digits": 357, "bits": 467.3978, "bits_per_digit": 1.3092}
+{"run": 1517, "model": "ngram", "order": 3, "corpus": "residual", "fold": 6, "name": "ngram-3", "train_digits": 3502, "test_digits": 459, "bits": 692.7816, "bits_per_digit": 1.5093}
+{"run": 1518, "model": "ngram", "order": 3, "corpus": "residual", "fold": 7, "name": "ngram-3", "train_digits": 3561, "test_digits": 400, "bits": 512.9424, "bits_per_digit": 1.2824}
+{"run": 1519, "model": "ngram", "order": 3, "corpus": "residual", "fold": 8, "name": "ngram-3", "train_digits": 3484, "test_digits": 477, "bits": 478.2302, "bits_per_digit": 1.0026}
+{"run": 1520, "model": "ngram", "order": 3, "corpus": "residual", "fold": 9, "name": "ngram-3", "train_digits": 3536, "test_digits": 425, "bits": 618.5822, "bits_per_digit": 1.4555}
+{"run": 1521, "model": "ngram", "order": 3, "corpus": "collage", "fold": 0, "name": "ngram-3", "train_digits": 10257, "test_digits": 1006, "bits": 2309.6588, "bits_per_digit": 2.2959}
+{"run": 1522, "model": "ngram", "order": 3, "corpus": "collage", "fold": 1, "name": "ngram-3", "train_digits": 10206, "test_digits": 1057, "bits": 2294.7504, "bits_per_digit": 2.171}
+{"run": 1523, "model": "ngram", "order": 3, "corpus": "collage", "fold": 2, "name": "ngram-3", "train_digits": 10257, "test_digits": 1006, "bits": 2429.888, "bits_per_digit": 2.4154}
+{"run": 1524, "model": "ngram", "order": 3, "corpus": "collage", "fold": 3, "name": "ngram-3", "train_digits": 10238, "test_digits": 1025, "bits": 2381.1436, "bits_per_digit": 2.3231}
+{"run": 1525, "model": "ngram", "order": 3, "corpus": "collage", "fold": 4, "name": "ngram-3", "train_digits": 10036, "test_digits": 1227, "bits": 2687.8424, "bits_per_digit": 2.1906}
+{"run": 1526, "model": "ngram", "order": 3, "corpus": "collage", "fold": 5, "name": "ngram-3", "train_digits": 10278, "test_digits": 985, "bits": 2138.1724, "bits_per_digit": 2.1707}
+{"run": 1527, "model": "ngram", "order": 3, "corpus": "collage", "fold": 6, "name": "ngram-3", "train_digits": 9998, "test_digits": 1265, "bits": 2825.6781, "bits_per_digit": 2.2337}
+{"run": 1528, "model": "ngram", "order": 3, "corpus": "collage", "fold": 7, "name": "ngram-3", "train_digits": 10168, "test_digits": 1095, "bits": 2481.7041, "bits_per_digit": 2.2664}
+{"run": 1529, "model": "ngram", "order": 3, "corpus": "collage", "fold": 8, "name": "ngram-3", "train_digits": 9885, "test_digits": 1378, "bits": 3128.8419, "bits_per_digit": 2.2706}
+{"run": 1530, "model": "ngram", "order": 3, "corpus": "collage", "fold": 9, "name": "ngram-3", "train_digits": 10044, "test_digits": 1219, "bits": 2677.3003, "bits_per_digit": 2.1963}
+{"run": 1531, "model": "ngram", "order": 4, "corpus": "residual", "fold": 0, "name": "ngram-4", "train_digits": 3620, "test_digits": 341, "bits": 613.402, "bits_per_digit": 1.7988}
+{"run": 1532, "model": "ngram", "order": 4, "corpus": "residual", "fold": 1, "name": "ngram-4", "train_digits": 3595, "test_digits": 366, "bits": 271.9609, "bits_per_digit": 0.7431}
+{"run": 1533, "model": "ngram", "order": 4, "corpus": "residual", "fold": 2, "name": "ngram-4", "train_digits": 3568, "test_digits": 393, "bits": 762.0074, "bits_per_digit": 1.939}
+{"run": 1534, "model": "ngram", "order": 4, "corpus": "residual", "fold": 3, "name": "ngram-4", "train_digits": 3672, "test_digits": 289, "bits": 206.1189, "bits_per_digit": 0.7132}
+{"run": 1535, "model": "ngram", "order": 4, "corpus": "residual", "fold": 4, "name": "ngram-4", "train_digits": 3507, "test_digits": 454, "bits": 418.5804, "bits_per_digit": 0.922}
+{"run": 1536, "model": "ngram", "order": 4, "corpus": "residual", "fold": 5, "name": "ngram-4", "train_digits": 3604, "test_digits": 357, "bits": 374.1336, "bits_per_digit": 1.048}
+{"run": 1537, "model": "ngram", "order": 4, "corpus": "residual", "fold": 6, "name": "ngram-4", "train_digits": 3502, "test_digits": 459, "bits": 570.7209, "bits_per_digit": 1.2434}
+{"run": 1538, "model": "ngram", "order": 4, "corpus": "residual", "fold": 7, "name": "ngram-4", "train_digits": 3561, "test_digits": 400, "bits": 412.9979, "bits_per_digit": 1.0325}
+{"run": 1539, "model": "ngram", "order": 4, "corpus": "residual", "fold": 8, "name": "ngram-4", "train_digits": 3484, "test_digits": 477, "bits": 303.7124, "bits_per_digit": 0.6367}
+{"run": 1540, "model": "ngram", "order": 4, "corpus": "residual", "fold": 9, "name": "ngram-4", "train_digits": 3536, "test_digits": 425, "bits": 542.2388, "bits_per_digit": 1.2759}
+{"run": 1541, "model": "ngram", "order": 4, "corpus": "collage", "fold": 0, "name": "ngram-4", "train_digits": 10257, "test_digits": 1006, "bits": 2424.3346, "bits_per_digit": 2.4099}
+{"run": 1542, "model": "ngram", "order": 4, "corpus": "collage", "fold": 1, "name": "ngram-4", "train_digits": 10206, "test_digits": 1057, "bits": 2343.5275, "bits_per_digit": 2.2171}
+{"run": 1543, "model": "ngram", "order": 4, "corpus": "collage", "fold": 2, "name": "ngram-4", "train_digits": 10257, "test_digits": 1006, "bits": 2532.6272, "bits_per_digit": 2.5175}
+{"run": 1544, "model": "ngram", "order": 4, "corpus": "collage", "fold": 3, "name": "ngram-4", "train_digits": 10238, "test_digits": 1025, "bits": 2510.1594, "bits_per_digit": 2.4489}
+{"run": 1545, "model": "ngram", "order": 4, "corpus": "collage", "fold": 4, "name": "ngram-4", "train_digits": 10036, "test_digits": 1227, "bits": 2743.4135, "bits_per_digit": 2.2359}
+{"run": 1546, "model": "ngram", "order": 4, "corpus": "collage", "fold": 5, "name": "ngram-4", "train_digits": 10278, "test_digits": 985, "bits": 2220.5761, "bits_per_digit": 2.2544}
+{"run": 1547, "model": "ngram", "order": 4, "corpus": "collage", "fold": 6, "name": "ngram-4", "train_digits": 9998, "test_digits": 1265, "bits": 2904.4802, "bits_per_digit": 2.296}
+{"run": 1548, "model": "ngram", "order": 4, "corpus": "collage", "fold": 7, "name": "ngram-4", "train_digits": 10168, "test_digits": 1095, "bits": 2583.8299, "bits_per_digit": 2.3597}
+{"run": 1549, "model": "ngram", "order": 4, "corpus": "collage", "fold": 8, "name": "ngram-4", "train_digits": 9885, "test_digits": 1378, "bits": 3234.647, "bits_per_digit": 2.3473}
+{"run": 1550, "model": "ngram", "order": 4, "corpus": "collage", "fold": 9, "name": "ngram-4", "train_digits": 10044, "test_digits": 1219, "bits": 2718.5665, "bits_per_digit": 2.2302}
+{"run": 1551, "model": "ngram", "order": 5, "corpus": "residual", "fold": 0, "name": "ngram-5", "train_digits": 3620, "test_digits": 341, "bits": 605.204, "bits_per_digit": 1.7748}
+{"run": 1552, "model": "ngram", "order": 5, "corpus": "residual", "fold": 1, "name": "ngram-5", "train_digits": 3595, "test_digits": 366, "bits": 253.5285, "bits_per_digit": 0.6927}
+{"run": 1553, "model": "ngram", "order": 5, "corpus": "residual", "fold": 2, "name": "ngram-5", "train_digits": 3568, "test_digits": 393, "bits": 749.1866, "bits_per_digit": 1.9063}
+{"run": 1554, "model": "ngram", "order": 5, "corpus": "residual", "fold": 3, "name": "ngram-5", "train_digits": 3672, "test_digits": 289, "bits": 167.0241, "bits_per_digit": 0.5779}
+{"run": 1555, "model": "ngram", "order": 5, "corpus": "residual", "fold": 4, "name": "ngram-5", "train_digits": 3507, "test_digits": 454, "bits": 390.1213, "bits_per_digit": 0.8593}
+{"run": 1556, "model": "ngram", "order": 5, "corpus": "residual", "fold": 5, "name": "ngram-5", "train_digits": 3604, "test_digits": 357, "bits": 348.2393, "bits_per_digit": 0.9755}
+{"run": 1557, "model": "ngram", "order": 5, "corpus": "residual", "fold": 6, "name": "ngram-5", "train_digits": 3502, "test_digits": 459, "bits": 532.8221, "bits_per_digit": 1.1608}
+{"run": 1558, "model": "ngram", "order": 5, "corpus": "residual", "fold": 7, "name": "ngram-5", "train_digits": 3561, "test_digits": 400, "bits": 406.5861, "bits_per_digit": 1.0165}
+{"run": 1559, "model": "ngram", "order": 5, "corpus": "residual", "fold": 8, "name": "ngram-5", "train_digits": 3484, "test_digits": 477, "bits": 248.1581, "bits_per_digit": 0.5202}
+{"run": 1560, "model": "ngram", "order": 5, "corpus": "residual", "fold": 9, "name": "ngram-5", "train_digits": 3536, "test_digits": 425, "bits": 538.8986, "bits_per_digit": 1.268}
+{"run": 1561, "model": "ngram", "order": 5, "corpus": "collage", "fold": 0, "name": "ngram-5", "train_digits": 10257, "test_digits": 1006, "bits": 2600.0906, "bits_per_digit": 2.5846}
+{"run": 1562, "model": "ngram", "order": 5, "corpus": "collage", "fold": 1, "name": "ngram-5", "train_digits": 10206, "test_digits": 1057, "bits": 2510.3488, "bits_per_digit": 2.375}
+{"run": 1563, "model": "ngram", "order": 5, "corpus": "collage", "fold": 2, "name": "ngram-5", "train_digits": 10257, "test_digits": 1006, "bits": 2707.6839, "bits_per_digit": 2.6915}
+{"run": 1564, "model": "ngram", "order": 5, "corpus": "collage", "fold": 3, "name": "ngram-5", "train_digits": 10238, "test_digits": 1025, "bits": 2684.4752, "bits_per_digit": 2.619}
+{"run": 1565, "model": "ngram", "order": 5, "corpus": "collage", "fold": 4, "name": "ngram-5", "train_digits": 10036, "test_digits": 1227, "bits": 2933.413, "bits_per_digit": 2.3907}
+{"run": 1566, "model": "ngram", "order": 5, "corpus": "collage", "fold": 5, "name": "ngram-5", "train_digits": 10278, "test_digits": 985, "bits": 2363.5714, "bits_per_digit": 2.3996}
+{"run": 1567, "model": "ngram", "order": 5, "corpus": "collage", "fold": 6, "name": "ngram-5", "train_digits": 9998, "test_digits": 1265, "bits": 3123.2672, "bits_per_digit": 2.469}
+{"run": 1568, "model": "ngram", "order": 5, "corpus": "collage", "fold": 7, "name": "ngram-5", "train_digits": 10168, "test_digits": 1095, "bits": 2772.6304, "bits_per_digit": 2.5321}
+{"run": 1569, "model": "ngram", "order": 5, "corpus": "collage", "fold": 8, "name": "ngram-5", "train_digits": 9885, "test_digits": 1378, "bits": 3455.9269, "bits_per_digit": 2.5079}
+{"run": 1570, "model": "ngram", "order": 5, "corpus": "collage", "fold": 9, "name": "ngram-5", "train_digits": 10044, "test_digits": 1219, "bits": 2897.4773, "bits_per_digit": 2.3769}
+{"run": 1571, "model": "ngram", "order": 6, "corpus": "residual", "fold": 0, "name": "ngram-6", "train_digits": 3620, "test_digits": 341, "bits": 610.1452, "bits_per_digit": 1.7893}
+{"run": 1572, "model": "ngram", "order": 6, "corpus": "residual", "fold": 1, "name": "ngram-6", "train_digits": 3595, "test_digits": 366, "bits": 250.2922, "bits_per_digit": 0.6839}
+{"run": 1573, "model": "ngram", "order": 6, "corpus": "residual", "fold": 2, "name": "ngram-6", "train_digits": 3568, "test_digits": 393, "bits": 757.8739, "bits_per_digit": 1.9284}
+{"run": 1574, "model": "ngram", "order": 6, "corpus": "residual", "fold": 3, "name": "ngram-6", "train_digits": 3672, "test_digits": 289, "bits": 151.1741, "bits_per_digit": 0.5231}
+{"run": 1575, "model": "ngram", "order": 6, "corpus": "residual", "fold": 4, "name": "ngram-6", "train_digits": 3507, "test_digits": 454, "bits": 379.4705, "bits_per_digit": 0.8358}
+{"run": 1576, "model": "ngram", "order": 6, "corpus": "residual", "fold": 5, "name": "ngram-6", "train_digits": 3604, "test_digits": 357, "bits": 343.5152, "bits_per_digit": 0.9622}
+{"run": 1577, "model": "ngram", "order": 6, "corpus": "residual", "fold": 6, "name": "ngram-6", "train_digits": 3502, "test_digits": 459, "bits": 519.7453, "bits_per_digit": 1.1323}
+{"run": 1578, "model": "ngram", "order": 6, "corpus": "residual", "fold": 7, "name": "ngram-6", "train_digits": 3561, "test_digits": 400, "bits": 408.7514, "bits_per_digit": 1.0219}
+{"run": 1579, "model": "ngram", "order": 6, "corpus": "residual", "fold": 8, "name": "ngram-6", "train_digits": 3484, "test_digits": 477, "bits": 227.3588, "bits_per_digit": 0.4766}
+{"run": 1580, "model": "ngram", "order": 6, "corpus": "residual", "fold": 9, "name": "ngram-6", "train_digits": 3536, "test_digits": 425, "bits": 549.8178, "bits_per_digit": 1.2937}
+{"run": 1581, "model": "ngram", "order": 6, "corpus": "collage", "fold": 0, "name": "ngram-6", "train_digits": 10257, "test_digits": 1006, "bits": 2749.591, "bits_per_digit": 2.7332}
+{"run": 1582, "model": "ngram", "order": 6, "corpus": "collage", "fold": 1, "name": "ngram-6", "train_digits": 10206, "test_digits": 1057, "bits": 2634.0466, "bits_per_digit": 2.492}
+{"run": 1583, "model": "ngram", "order": 6, "corpus": "collage", "fold": 2, "name": "ngram-6", "train_digits": 10257, "test_digits": 1006, "bits": 2835.6525, "bits_per_digit": 2.8187}
+{"run": 1584, "model": "ngram", "order": 6, "corpus": "collage", "fold": 3, "name": "ngram-6", "train_digits": 10238, "test_digits": 1025, "bits": 2842.8266, "bits_per_digit": 2.7735}
+{"run": 1585, "model": "ngram", "order": 6, "corpus": "collage", "fold": 4, "name": "ngram-6", "train_digits": 10036, "test_digits": 1227, "bits": 3106.1888, "bits_per_digit": 2.5315}
+{"run": 1586, "model": "ngram", "order": 6, "corpus": "collage", "fold": 5, "name": "ngram-6", "train_digits": 10278, "test_digits": 985, "bits": 2504.9965, "bits_per_digit": 2.5431}
+{"run": 1587, "model": "ngram", "order": 6, "corpus": "collage", "fold": 6, "name": "ngram-6", "train_digits": 9998, "test_digits": 1265, "bits": 3292.9607, "bits_per_digit": 2.6031}
+{"run": 1588, "model": "ngram", "order": 6, "corpus": "collage", "fold": 7, "name": "ngram-6", "train_digits": 10168, "test_digits": 1095, "bits": 2942.0008, "bits_per_digit": 2.6868}
+{"run": 1589, "model": "ngram", "order": 6, "corpus": "collage", "fold": 8, "name": "ngram-6", "train_digits": 9885, "test_digits": 1378, "bits": 3647.347, "bits_per_digit": 2.6468}
+{"run": 1590, "model": "ngram", "order": 6, "corpus": "collage", "fold": 9, "name": "ngram-6", "train_digits": 10044, "test_digits": 1219, "bits": 3065.0461, "bits_per_digit": 2.5144}
+{"run": 1591, "model": "ngram", "order": 7, "corpus": "residual", "fold": 0, "name": "ngram-7", "train_digits": 3620, "test_digits": 341, "bits": 622.7755, "bits_per_digit": 1.8263}
+{"run": 1592, "model": "ngram", "order": 7, "corpus": "residual", "fold": 1, "name": "ngram-7", "train_digits": 3595, "test_digits": 366, "bits": 256.4624, "bits_per_digit": 0.7007}
+{"run": 1593, "model": "ngram", "order": 7, "corpus": "residual", "fold": 2, "name": "ngram-7", "train_digits": 3568, "test_digits": 393, "bits": 775.2478, "bits_per_digit": 1.9726}
+{"run": 1594, "model": "ngram", "order": 7, "corpus": "residual", "fold": 3, "name": "ngram-7", "train_digits": 3672, "test_digits": 289, "bits": 150.4154, "bits_per_digit": 0.5205}
+{"run": 1595, "model": "ngram", "order": 7, "corpus": "residual", "fold": 4, "name": "ngram-7", "train_digits": 3507, "test_digits": 454, "bits": 380.1254, "bits_per_digit": 0.8373}
+{"run": 1596, "model": "ngram", "order": 7, "corpus": "residual", "fold": 5, "name": "ngram-7", "train_digits": 3604, "test_digits": 357, "bits": 353.2474, "bits_per_digit": 0.9895}
+{"run": 1597, "model": "ngram", "order": 7, "corpus": "residual", "fold": 6, "name": "ngram-7", "train_digits": 3502, "test_digits": 459, "bits": 524.4188, "bits_per_digit": 1.1425}
+{"run": 1598, "model": "ngram", "order": 7, "corpus": "residual", "fold": 7, "name": "ngram-7", "train_digits": 3561, "test_digits": 400, "bits": 424.17, "bits_per_digit": 1.0604}
+{"run": 1599, "model": "ngram", "order": 7, "corpus": "residual", "fold": 8, "name": "ngram-7", "train_digits": 3484, "test_digits": 477, "bits": 224.9249, "bits_per_digit": 0.4715}
+{"run": 1600, "model": "ngram", "order": 7, "corpus": "residual", "fold": 9, "name": "ngram-7", "train_digits": 3536, "test_digits": 425, "bits": 564.0931, "bits_per_digit": 1.3273}
+{"run": 1601, "model": "ngram", "order": 7, "corpus": "collage", "fold": 0, "name": "ngram-7", "train_digits": 10257, "test_digits": 1006, "bits": 2875.8002, "bits_per_digit": 2.8586}
+{"run": 1602, "model": "ngram", "order": 7, "corpus": "collage", "fold": 1, "name": "ngram-7", "train_digits": 10206, "test_digits": 1057, "bits": 2751.9096, "bits_per_digit": 2.6035}
+{"run": 1603, "model": "ngram", "order": 7, "corpus": "collage", "fold": 2, "name": "ngram-7", "train_digits": 10257, "test_digits": 1006, "bits": 2940.1024, "bits_per_digit": 2.9226}
+{"run": 1604, "model": "ngram", "order": 7, "corpus": "collage", "fold": 3, "name": "ngram-7", "train_digits": 10238, "test_digits": 1025, "bits": 2959.3126, "bits_per_digit": 2.8871}
+{"run": 1605, "model": "ngram", "order": 7, "corpus": "collage", "fold": 4, "name": "ngram-7", "train_digits": 10036, "test_digits": 1227, "bits": 3243.3386, "bits_per_digit": 2.6433}
+{"run": 1606, "model": "ngram", "order": 7, "corpus": "collage", "fold": 5, "name": "ngram-7", "train_digits": 10278, "test_digits": 985, "bits": 2611.7096, "bits_per_digit": 2.6515}
+{"run": 1607, "model": "ngram", "order": 7, "corpus": "collage", "fold": 6, "name": "ngram-7", "train_digits": 9998, "test_digits": 1265, "bits": 3424.9711, "bits_per_digit": 2.7075}
+{"run": 1608, "model": "ngram", "order": 7, "corpus": "collage", "fold": 7, "name": "ngram-7", "train_digits": 10168, "test_digits": 1095, "bits": 3054.8836, "bits_per_digit": 2.7898}
+{"run": 1609, "model": "ngram", "order": 7, "corpus": "collage", "fold": 8, "name": "ngram-7", "train_digits": 9885, "test_digits": 1378, "bits": 3800.5327, "bits_per_digit": 2.758}
+{"run": 1610, "model": "ngram", "order": 7, "corpus": "collage", "fold": 9, "name": "ngram-7", "train_digits": 10044, "test_digits": 1219, "bits": 3197.8832, "bits_per_digit": 2.6234}
+{"run": 1611, "model": "ngram", "order": 8, "corpus": "residual", "fold": 0, "name": "ngram-8", "train_digits": 3620, "test_digits": 341, "bits": 637.6422, "bits_per_digit": 1.8699}
+{"run": 1612, "model": "ngram", "order": 8, "corpus": "residual", "fold": 1, "name": "ngram-8", "train_digits": 3595, "test_digits": 366, "bits": 267.0307, "bits_per_digit": 0.7296}
+{"run": 1613, "model": "ngram", "order": 8, "corpus": "residual", "fold": 2, "name": "ngram-8", "train_digits": 3568, "test_digits": 393, "bits": 799.1697, "bits_per_digit": 2.0335}
+{"run": 1614, "model": "ngram", "order": 8, "corpus": "residual", "fold": 3, "name": "ngram-8", "train_digits": 3672, "test_digits": 289, "bits": 152.2182, "bits_per_digit": 0.5267}
+{"run": 1615, "model": "ngram", "order": 8, "corpus": "residual", "fold": 4, "name": "ngram-8", "train_digits": 3507, "test_digits": 454, "bits": 385.7502, "bits_per_digit": 0.8497}
+{"run": 1616, "model": "ngram", "order": 8, "corpus": "residual", "fold": 5, "name": "ngram-8", "train_digits": 3604, "test_digits": 357, "bits": 361.6578, "bits_per_digit": 1.013}
+{"run": 1617, "model": "ngram", "order": 8, "corpus": "residual", "fold": 6, "name": "ngram-8", "train_digits": 3502, "test_digits": 459, "bits": 530.1185, "bits_per_digit": 1.1549}
+{"run": 1618, "model": "ngram", "order": 8, "corpus": "residual", "fold": 7, "name": "ngram-8", "train_digits": 3561, "test_digits": 400, "bits": 445.1265, "bits_per_digit": 1.1128}
+{"run": 1619, "model": "ngram", "order": 8, "corpus": "residual", "fold": 8, "name": "ngram-8", "train_digits": 3484, "test_digits": 477, "bits": 228.275, "bits_per_digit": 0.4786}
+{"run": 1620, "model": "ngram", "order": 8, "corpus": "residual", "fold": 9, "name": "ngram-8", "train_digits": 3536, "test_digits": 425, "bits": 577.5109, "bits_per_digit": 1.3588}
+{"run": 1621, "model": "ngram", "order": 8, "corpus": "collage", "fold": 0, "name": "ngram-8", "train_digits": 10257, "test_digits": 1006, "bits": 2966.3789, "bits_per_digit": 2.9487}
+{"run": 1622, "model": "ngram", "order": 8, "corpus": "collage", "fold": 1, "name": "ngram-8", "train_digits": 10206, "test_digits": 1057, "bits": 2854.9591, "bits_per_digit": 2.701}
+{"run": 1623, "model": "ngram", "order": 8, "corpus": "collage", "fold": 2, "name": "ngram-8", "train_digits": 10257, "test_digits": 1006, "bits": 3020.8525, "bits_per_digit": 3.0028}
+{"run": 1624, "model": "ngram", "order": 8, "corpus": "collage", "fold": 3, "name": "ngram-8", "train_digits": 10238, "test_digits": 1025, "bits": 3041.5843, "bits_per_digit": 2.9674}
+{"run": 1625, "model": "ngram", "order": 8, "corpus": "collage", "fold": 4, "name": "ngram-8", "train_digits": 10036, "test_digits": 1227, "bits": 3348.5785, "bits_per_digit": 2.7291}
+{"run": 1626, "model": "ngram", "order": 8, "corpus": "collage", "fold": 5, "name": "ngram-8", "train_digits": 10278, "test_digits": 985, "bits": 2683.0605, "bits_per_digit": 2.7239}
+{"run": 1627, "model": "ngram", "order": 8, "corpus": "collage", "fold": 6, "name": "ngram-8", "train_digits": 9998, "test_digits": 1265, "bits": 3538.005, "bits_per_digit": 2.7968}
+{"run": 1628, "model": "ngram", "order": 8, "corpus": "collage", "fold": 7, "name": "ngram-8", "train_digits": 10168, "test_digits": 1095, "bits": 3142.2289, "bits_per_digit": 2.8696}
+{"run": 1629, "model": "ngram", "order": 8, "corpus": "collage", "fold": 8, "name": "ngram-8", "train_digits": 9885, "test_digits": 1378, "bits": 3925.5531, "bits_per_digit": 2.8487}
+{"run": 1630, "model": "ngram", "order": 8, "corpus": "collage", "fold": 9, "name": "ngram-8", "train_digits": 10044, "test_digits": 1219, "bits": 3300.7928, "bits_per_digit": 2.7078}
+{"run": 1631, "model": "ngram", "order": 9, "corpus": "residual", "fold": 0, "name": "ngram-9", "train_digits": 3620, "test_digits": 341, "bits": 651.9277, "bits_per_digit": 1.9118}
+{"run": 1632, "model": "ngram", "order": 9, "corpus": "residual", "fold": 1, "name": "ngram-9", "train_digits": 3595, "test_digits": 366, "bits": 279.1634, "bits_per_digit": 0.7627}
+{"run": 1633, "model": "ngram", "order": 9, "corpus": "residual", "fold": 2, "name": "ngram-9", "train_digits": 3568, "test_digits": 393, "bits": 823.0725, "bits_per_digit": 2.0943}
+{"run": 1634, "model": "ngram", "order": 9, "corpus": "residual", "fold": 3, "name": "ngram-9", "train_digits": 3672, "test_digits": 289, "bits": 155.4134, "bits_per_digit": 0.5378}
+{"run": 1635, "model": "ngram", "order": 9, "corpus": "residual", "fold": 4, "name": "ngram-9", "train_digits": 3507, "test_digits": 454, "bits": 392.4858, "bits_per_digit": 0.8645}
+{"run": 1636, "model": "ngram", "order": 9, "corpus": "residual", "fold": 5, "name": "ngram-9", "train_digits": 3604, "test_digits": 357, "bits": 371.1803, "bits_per_digit": 1.0397}
+{"run": 1637, "model": "ngram", "order": 9, "corpus": "residual", "fold": 6, "name": "ngram-9", "train_digits": 3502, "test_digits": 459, "bits": 536.3098, "bits_per_digit": 1.1684}
+{"run": 1638, "model": "ngram", "order": 9, "corpus": "residual", "fold": 7, "name": "ngram-9", "train_digits": 3561, "test_digits": 400, "bits": 464.5649, "bits_per_digit": 1.1614}
+{"run": 1639, "model": "ngram", "order": 9, "corpus": "residual", "fold": 8, "name": "ngram-9", "train_digits": 3484, "test_digits": 477, "bits": 234.6038, "bits_per_digit": 0.4918}
+{"run": 1640, "model": "ngram", "order": 9, "corpus": "residual", "fold": 9, "name": "ngram-9", "train_digits": 3536, "test_digits": 425, "bits": 590.866, "bits_per_digit": 1.3903}
+{"run": 1641, "model": "ngram", "order": 9, "corpus": "collage", "fold": 0, "name": "ngram-9", "train_digits": 10257, "test_digits": 1006, "bits": 3021.7755, "bits_per_digit": 3.0038}
+{"run": 1642, "model": "ngram", "order": 9, "corpus": "collage", "fold": 1, "name": "ngram-9", "train_digits": 10206, "test_digits": 1057, "bits": 2916.0358, "bits_per_digit": 2.7588}
+{"run": 1643, "model": "ngram", "order": 9, "corpus": "collage", "fold": 2, "name": "ngram-9", "train_digits": 10257, "test_digits": 1006, "bits": 3082.3918, "bits_per_digit": 3.064}
+{"run": 1644, "model": "ngram", "order": 9, "corpus": "collage", "fold": 3, "name": "ngram-9", "train_digits": 10238, "test_digits": 1025, "bits": 3097.5402, "bits_per_digit": 3.022}
+{"run": 1645, "model": "ngram", "order": 9, "corpus": "collage", "fold": 4, "name": "ngram-9", "train_digits": 10036, "test_digits": 1227, "bits": 3439.2152, "bits_per_digit": 2.8029}
+{"run": 1646, "model": "ngram", "order": 9, "corpus": "collage", "fold": 5, "name": "ngram-9", "train_digits": 10278, "test_digits": 985, "bits": 2741.2982, "bits_per_digit": 2.783}
+{"run": 1647, "model": "ngram", "order": 9, "corpus": "collage", "fold": 6, "name": "ngram-9", "train_digits": 9998, "test_digits": 1265, "bits": 3605.9709, "bits_per_digit": 2.8506}
+{"run": 1648, "model": "ngram", "order": 9, "corpus": "collage", "fold": 7, "name": "ngram-9", "train_digits": 10168, "test_digits": 1095, "bits": 3199.2627, "bits_per_digit": 2.9217}
+{"run": 1649, "model": "ngram", "order": 9, "corpus": "collage", "fold": 8, "name": "ngram-9", "train_digits": 9885, "test_digits": 1378, "bits": 4009.9549, "bits_per_digit": 2.91}
+{"run": 1650, "model": "ngram", "order": 9, "corpus": "collage", "fold": 9, "name": "ngram-9", "train_digits": 10044, "test_digits": 1219, "bits": 3371.451, "bits_per_digit": 2.7658}
+{"run": 1651, "model": "ngram", "order": 10, "corpus": "residual", "fold": 0, "name": "ngram-10", "train_digits": 3620, "test_digits": 341, "bits": 665.0595, "bits_per_digit": 1.9503}
+{"run": 1652, "model": "ngram", "order": 10, "corpus": "residual", "fold": 1, "name": "ngram-10", "train_digits": 3595, "test_digits": 366, "bits": 288.4655, "bits_per_digit": 0.7882}
+{"run": 1653, "model": "ngram", "order": 10, "corpus": "residual", "fold": 2, "name": "ngram-10", "train_digits": 3568, "test_digits": 393, "bits": 841.9104, "bits_per_digit": 2.1423}
+{"run": 1654, "model": "ngram", "order": 10, "corpus": "residual", "fold": 3, "name": "ngram-10", "train_digits": 3672, "test_digits": 289, "bits": 158.0789, "bits_per_digit": 0.547}
+{"run": 1655, "model": "ngram", "order": 10, "corpus": "residual", "fold": 4, "name": "ngram-10", "train_digits": 3507, "test_digits": 454, "bits": 398.882, "bits_per_digit": 0.8786}
+{"run": 1656, "model": "ngram", "order": 10, "corpus": "residual", "fold": 5, "name": "ngram-10", "train_digits": 3604, "test_digits": 357, "bits": 382.0892, "bits_per_digit": 1.0703}
+{"run": 1657, "model": "ngram", "order": 10, "corpus": "residual", "fold": 6, "name": "ngram-10", "train_digits": 3502, "test_digits": 459, "bits": 542.1301, "bits_per_digit": 1.1811}
+{"run": 1658, "model": "ngram", "order": 10, "corpus": "residual", "fold": 7, "name": "ngram-10", "train_digits": 3561, "test_digits": 400, "bits": 483.429, "bits_per_digit": 1.2086}
+{"run": 1659, "model": "ngram", "order": 10, "corpus": "residual", "fold": 8, "name": "ngram-10", "train_digits": 3484, "test_digits": 477, "bits": 240.1174, "bits_per_digit": 0.5034}
+{"run": 1660, "model": "ngram", "order": 10, "corpus": "residual", "fold": 9, "name": "ngram-10", "train_digits": 3536, "test_digits": 425, "bits": 606.278, "bits_per_digit": 1.4265}
+{"run": 1661, "model": "ngram", "order": 10, "corpus": "collage", "fold": 0, "name": "ngram-10", "train_digits": 10257, "test_digits": 1006, "bits": 3061.6293, "bits_per_digit": 3.0434}
+{"run": 1662, "model": "ngram", "order": 10, "corpus": "collage", "fold": 1, "name": "ngram-10", "train_digits": 10206, "test_digits": 1057, "bits": 2968.4283, "bits_per_digit": 2.8084}
+{"run": 1663, "model": "ngram", "order": 10, "corpus": "collage", "fold": 2, "name": "ngram-10", "train_digits": 10257, "test_digits": 1006, "bits": 3123.6913, "bits_per_digit": 3.1051}
+{"run": 1664, "model": "ngram", "order": 10, "corpus": "collage", "fold": 3, "name": "ngram-10", "train_digits": 10238, "test_digits": 1025, "bits": 3137.1636, "bits_per_digit": 3.0606}
+{"run": 1665, "model": "ngram", "order": 10, "corpus": "collage", "fold": 4, "name": "ngram-10", "train_digits": 10036, "test_digits": 1227, "bits": 3501.9837, "bits_per_digit": 2.8541}
+{"run": 1666, "model": "ngram", "order": 10, "corpus": "collage", "fold": 5, "name": "ngram-10", "train_digits": 10278, "test_digits": 985, "bits": 2786.7035, "bits_per_digit": 2.8291}
+{"run": 1667, "model": "ngram", "order": 10, "corpus": "collage", "fold": 6, "name": "ngram-10", "train_digits": 9998, "test_digits": 1265, "bits": 3660.5157, "bits_per_digit": 2.8937}
+{"run": 1668, "model": "ngram", "order": 10, "corpus": "collage", "fold": 7, "name": "ngram-10", "train_digits": 10168, "test_digits": 1095, "bits": 3240.1766, "bits_per_digit": 2.9591}
+{"run": 1669, "model": "ngram", "order": 10, "corpus": "collage", "fold": 8, "name": "ngram-10", "train_digits": 9885, "test_digits": 1378, "bits": 4068.5719, "bits_per_digit": 2.9525}
+{"run": 1670, "model": "ngram", "order": 10, "corpus": "collage", "fold": 9, "name": "ngram-10", "train_digits": 10044, "test_digits": 1219, "bits": 3425.6686, "bits_per_digit": 2.8102}
+{"run": 1671, "model": "ngram", "order": 11, "corpus": "residual", "fold": 0, "name": "ngram-11", "train_digits": 3620, "test_digits": 341, "bits": 677.2863, "bits_per_digit": 1.9862}
+{"run": 1672, "model": "ngram", "order": 11, "corpus": "residual", "fold": 1, "name": "ngram-11", "train_digits": 3595, "test_digits": 366, "bits": 296.8446, "bits_per_digit": 0.8111}
+{"run": 1673, "model": "ngram", "order": 11, "corpus": "residual", "fold": 2, "name": "ngram-11", "train_digits": 3568, "test_digits": 393, "bits": 855.8372, "bits_per_digit": 2.1777}
+{"run": 1674, "model": "ngram", "order": 11, "corpus": "residual", "fold": 3, "name": "ngram-11", "train_digits": 3672, "test_digits": 289, "bits": 157.2199, "bits_per_digit": 0.544}
+{"run": 1675, "model": "ngram", "order": 11, "corpus": "residual", "fold": 4, "name": "ngram-11", "train_digits": 3507, "test_digits": 454, "bits": 403.6652, "bits_per_digit": 0.8891}
+{"run": 1676, "model": "ngram", "order": 11, "corpus": "residual", "fold": 5, "name": "ngram-11", "train_digits": 3604, "test_digits": 357, "bits": 394.0565, "bits_per_digit": 1.1038}
+{"run": 1677, "model": "ngram", "order": 11, "corpus": "residual", "fold": 6, "name": "ngram-11", "train_digits": 3502, "test_digits": 459, "bits": 547.4248, "bits_per_digit": 1.1926}
+{"run": 1678, "model": "ngram", "order": 11, "corpus": "residual", "fold": 7, "name": "ngram-11", "train_digits": 3561, "test_digits": 400, "bits": 494.1871, "bits_per_digit": 1.2355}
+{"run": 1679, "model": "ngram", "order": 11, "corpus": "residual", "fold": 8, "name": "ngram-11", "train_digits": 3484, "test_digits": 477, "bits": 244.4303, "bits_per_digit": 0.5124}
+{"run": 1680, "model": "ngram", "order": 11, "corpus": "residual", "fold": 9, "name": "ngram-11", "train_digits": 3536, "test_digits": 425, "bits": 614.7524, "bits_per_digit": 1.4465}
+{"run": 1681, "model": "ngram", "order": 11, "corpus": "collage", "fold": 0, "name": "ngram-11", "train_digits": 10257, "test_digits": 1006, "bits": 3081.9103, "bits_per_digit": 3.0635}
+{"run": 1682, "model": "ngram", "order": 11, "corpus": "collage", "fold": 1, "name": "ngram-11", "train_digits": 10206, "test_digits": 1057, "bits": 2998.3066, "bits_per_digit": 2.8366}
+{"run": 1683, "model": "ngram", "order": 11, "corpus": "collage", "fold": 2, "name": "ngram-11", "train_digits": 10257, "test_digits": 1006, "bits": 3141.63, "bits_per_digit": 3.1229}
+{"run": 1684, "model": "ngram", "order": 11, "corpus": "collage", "fold": 3, "name": "ngram-11", "train_digits": 10238, "test_digits": 1025, "bits": 3155.3909, "bits_per_digit": 3.0784}
+{"run": 1685, "model": "ngram", "order": 11, "corpus": "collage", "fold": 4, "name": "ngram-11", "train_digits": 10036, "test_digits": 1227, "bits": 3542.5341, "bits_per_digit": 2.8872}
+{"run": 1686, "model": "ngram", "order": 11, "corpus": "collage", "fold": 5, "name": "ngram-11", "train_digits": 10278, "test_digits": 985, "bits": 2821.1836, "bits_per_digit": 2.8641}
+{"run": 1687, "model": "ngram", "order": 11, "corpus": "collage", "fold": 6, "name": "ngram-11", "train_digits": 9998, "test_digits": 1265, "bits": 3691.494, "bits_per_digit": 2.9182}
+{"run": 1688, "model": "ngram", "order": 11, "corpus": "collage", "fold": 7, "name": "ngram-11", "train_digits": 10168, "test_digits": 1095, "bits": 3271.1764, "bits_per_digit": 2.9874}
+{"run": 1689, "model": "ngram", "order": 11, "corpus": "collage", "fold": 8, "name": "ngram-11", "train_digits": 9885, "test_digits": 1378, "bits": 4104.8596, "bits_per_digit": 2.9789}
+{"run": 1690, "model": "ngram", "order": 11, "corpus": "collage", "fold": 9, "name": "ngram-11", "train_digits": 10044, "test_digits": 1219, "bits": 3455.5625, "bits_per_digit": 2.8348}
+{"run": 1691, "model": "ngram", "order": 12, "corpus": "residual", "fold": 0, "name": "ngram-12", "train_digits": 3620, "test_digits": 341, "bits": 686.219, "bits_per_digit": 2.0124}
+{"run": 1692, "model": "ngram", "order": 12, "corpus": "residual", "fold": 1, "name": "ngram-12", "train_digits": 3595, "test_digits": 366, "bits": 304.0309, "bits_per_digit": 0.8307}
+{"run": 1693, "model": "ngram", "order": 12, "corpus": "residual", "fold": 2, "name": "ngram-12", "train_digits": 3568, "test_digits": 393, "bits": 868.2828, "bits_per_digit": 2.2094}
+{"run": 1694, "model": "ngram", "order": 12, "corpus": "residual", "fold": 3, "name": "ngram-12", "train_digits": 3672, "test_digits": 289, "bits": 158.9626, "bits_per_digit": 0.55}
+{"run": 1695, "model": "ngram", "order": 12, "corpus": "residual", "fold": 4, "name": "ngram-12", "train_digits": 3507, "test_digits": 454, "bits": 409.2571, "bits_per_digit": 0.9014}
+{"run": 1696, "model": "ngram", "order": 12, "corpus": "residual", "fold": 5, "name": "ngram-12", "train_digits": 3604, "test_digits": 357, "bits": 403.7905, "bits_per_digit": 1.1311}
+{"run": 1697, "model": "ngram", "order": 12, "corpus": "residual", "fold": 6, "name": "ngram-12", "train_digits": 3502, "test_digits": 459, "bits": 552.7373, "bits_per_digit": 1.2042}
+{"run": 1698, "model": "ngram", "order": 12, "corpus": "residual", "fold": 7, "name": "ngram-12", "train_digits": 3561, "test_digits": 400, "bits": 511.5596, "bits_per_digit": 1.2789}
+{"run": 1699, "model": "ngram", "order": 12, "corpus": "residual", "fold": 8, "name": "ngram-12", "train_digits": 3484, "test_digits": 477, "bits": 250.3657, "bits_per_digit": 0.5249}
+{"run": 1700, "model": "ngram", "order": 12, "corpus": "residual", "fold": 9, "name": "ngram-12", "train_digits": 3536, "test_digits": 425, "bits": 620.7603, "bits_per_digit": 1.4606}
+{"run": 1701, "model": "ngram", "order": 12, "corpus": "collage", "fold": 0, "name": "ngram-12", "train_digits": 10257, "test_digits": 1006, "bits": 3094.9482, "bits_per_digit": 3.0765}
+{"run": 1702, "model": "ngram", "order": 12, "corpus": "collage", "fold": 1, "name": "ngram-12", "train_digits": 10206, "test_digits": 1057, "bits": 3015.4255, "bits_per_digit": 2.8528}
+{"run": 1703, "model": "ngram", "order": 12, "corpus": "collage", "fold": 2, "name": "ngram-12", "train_digits": 10257, "test_digits": 1006, "bits": 3156.2561, "bits_per_digit": 3.1374}
+{"run": 1704, "model": "ngram", "order": 12, "corpus": "collage", "fold": 3, "name": "ngram-12", "train_digits": 10238, "test_digits": 1025, "bits": 3165.6777, "bits_per_digit": 3.0885}
+{"run": 1705, "model": "ngram", "order": 12, "corpus": "collage", "fold": 4, "name": "ngram-12", "train_digits": 10036, "test_digits": 1227, "bits": 3568.4899, "bits_per_digit": 2.9083}
+{"run": 1706, "model": "ngram", "order": 12, "corpus": "collage", "fold": 5, "name": "ngram-12", "train_digits": 10278, "test_digits": 985, "bits": 2839.0684, "bits_per_digit": 2.8823}
+{"run": 1707, "model": "ngram", "order": 12, "corpus": "collage", "fold": 6, "name": "ngram-12", "train_digits": 9998, "test_digits": 1265, "bits": 3716.3497, "bits_per_digit": 2.9378}
+{"run": 1708, "model": "ngram", "order": 12, "corpus": "collage", "fold": 7, "name": "ngram-12", "train_digits": 10168, "test_digits": 1095, "bits": 3285.5769, "bits_per_digit": 3.0005}
+{"run": 1709, "model": "ngram", "order": 12, "corpus": "collage", "fold": 8, "name": "ngram-12", "train_digits": 9885, "test_digits": 1378, "bits": 4126.6626, "bits_per_digit": 2.9947}
+{"run": 1710, "model": "ngram", "order": 12, "corpus": "collage", "fold": 9, "name": "ngram-12", "train_digits": 10044, "test_digits": 1219, "bits": 3478.0608, "bits_per_digit": 2.8532}
+{"run": 1711, "model": "gru", "hidden": 32, "seed": 0, "corpus": "residual", "fold": 0, "name": "gru-32-s0", "train_digits": 3620, "test_digits": 341, "bits": 867.8278, "bits_per_digit": 2.5449, "epochs": 86}
+{"run": 1712, "model": "gru", "hidden": 32, "seed": 0, "corpus": "residual", "fold": 1, "name": "gru-32-s0", "train_digits": 3595, "test_digits": 366, "bits": 403.5209, "bits_per_digit": 1.1025, "epochs": 100}
+{"run": 1713, "model": "gru", "hidden": 32, "seed": 0, "corpus": "residual", "fold": 2, "name": "gru-32-s0", "train_digits": 3568, "test_digits": 393, "bits": 1064.2996, "bits_per_digit": 2.7081, "epochs": 69}
+{"run": 1714, "model": "gru", "hidden": 32, "seed": 0, "corpus": "residual", "fold": 3, "name": "gru-32-s0", "train_digits": 3672, "test_digits": 289, "bits": 264.5474, "bits_per_digit": 0.9154, "epochs": 80}
+{"run": 1715, "model": "gru", "hidden": 32, "seed": 0, "corpus": "residual", "fold": 4, "name": "gru-32-s0", "train_digits": 3507, "test_digits": 454, "bits": 488.8353, "bits_per_digit": 1.0767, "epochs": 76}
+{"run": 1716, "model": "gru", "hidden": 32, "seed": 0, "corpus": "residual", "fold": 5, "name": "gru-32-s0", "train_digits": 3604, "test_digits": 357, "bits": 433.9752, "bits_per_digit": 1.2156, "epochs": 81}
+{"run": 1717, "model": "gru", "hidden": 32, "seed": 0, "corpus": "residual", "fold": 6, "name": "gru-32-s0", "train_digits": 3502, "test_digits": 459, "bits": 740.6542, "bits_per_digit": 1.6136, "epochs": 76}
+{"run": 1718, "model": "gru", "hidden": 32, "seed": 0, "corpus": "residual", "fold": 7, "name": "gru-32-s0", "train_digits": 3561, "test_digits": 400, "bits": 617.499, "bits_per_digit": 1.5437, "epochs": 111}
+{"run": 1719, "model": "gru", "hidden": 32, "seed": 0, "corpus": "residual", "fold": 8, "name": "gru-32-s0", "train_digits": 3484, "test_digits": 477, "bits": 404.1637, "bits_per_digit": 0.8473, "epochs": 69}
+{"run": 1720, "model": "gru", "hidden": 32, "seed": 0, "corpus": "residual", "fold": 9, "name": "gru-32-s0", "train_digits": 3536, "test_digits": 425, "bits": 806.3744, "bits_per_digit": 1.8974, "epochs": 69}
+{"run": 1721, "model": "gru", "hidden": 32, "seed": 0, "corpus": "collage", "fold": 0, "name": "gru-32-s0", "train_digits": 10257, "test_digits": 1006, "bits": 2388.6326, "bits_per_digit": 2.3744, "epochs": 21}
+{"run": 1722, "model": "gru", "hidden": 32, "seed": 0, "corpus": "collage", "fold": 1, "name": "gru-32-s0", "train_digits": 10206, "test_digits": 1057, "bits": 2348.3946, "bits_per_digit": 2.2218, "epochs": 23}
+{"run": 1723, "model": "gru", "hidden": 32, "seed": 0, "corpus": "collage", "fold": 2, "name": "gru-32-s0", "train_digits": 10257, "test_digits": 1006, "bits": 2502.8708, "bits_per_digit": 2.4879, "epochs": 28}
+{"run": 1724, "model": "gru", "hidden": 32, "seed": 0, "corpus": "collage", "fold": 3, "name": "gru-32-s0", "train_digits": 10238, "test_digits": 1025, "bits": 2414.3211, "bits_per_digit": 2.3554, "epochs": 17}
+{"run": 1725, "model": "gru", "hidden": 32, "seed": 0, "corpus": "collage", "fold": 4, "name": "gru-32-s0", "train_digits": 10036, "test_digits": 1227, "bits": 2828.898, "bits_per_digit": 2.3055, "epochs": 23}
+{"run": 1726, "model": "gru", "hidden": 32, "seed": 0, "corpus": "collage", "fold": 5, "name": "gru-32-s0", "train_digits": 10278, "test_digits": 985, "bits": 2196.4125, "bits_per_digit": 2.2299, "epochs": 25}
+{"run": 1727, "model": "gru", "hidden": 32, "seed": 0, "corpus": "collage", "fold": 6, "name": "gru-32-s0", "train_digits": 9998, "test_digits": 1265, "bits": 2930.7715, "bits_per_digit": 2.3168, "epochs": 22}
+{"run": 1728, "model": "gru", "hidden": 32, "seed": 0, "corpus": "collage", "fold": 7, "name": "gru-32-s0", "train_digits": 10168, "test_digits": 1095, "bits": 2554.574, "bits_per_digit": 2.3329, "epochs": 15}
+{"run": 1729, "model": "gru", "hidden": 32, "seed": 0, "corpus": "collage", "fold": 8, "name": "gru-32-s0", "train_digits": 9885, "test_digits": 1378, "bits": 3122.0305, "bits_per_digit": 2.2656, "epochs": 21}
+{"run": 1730, "model": "gru", "hidden": 32, "seed": 0, "corpus": "collage", "fold": 9, "name": "gru-32-s0", "train_digits": 10044, "test_digits": 1219, "bits": 2789.9524, "bits_per_digit": 2.2887, "epochs": 22}
+{"run": 1731, "model": "gru", "hidden": 64, "seed": 0, "corpus": "residual", "fold": 0, "name": "gru-64-s0", "train_digits": 3620, "test_digits": 341, "bits": 851.9956, "bits_per_digit": 2.4985, "epochs": 60}
+{"run": 1732, "model": "gru", "hidden": 64, "seed": 0, "corpus": "residual", "fold": 1, "name": "gru-64-s0", "train_digits": 3595, "test_digits": 366, "bits": 345.0842, "bits_per_digit": 0.9429, "epochs": 45}
+{"run": 1733, "model": "gru", "hidden": 64, "seed": 0, "corpus": "residual", "fold": 2, "name": "gru-64-s0", "train_digits": 3568, "test_digits": 393, "bits": 914.8716, "bits_per_digit": 2.3279, "epochs": 35}
+{"run": 1734, "model": "gru", "hidden": 64, "seed": 0, "corpus": "residual", "fold": 3, "name": "gru-64-s0", "train_digits": 3672, "test_digits": 289, "bits": 219.5113, "bits_per_digit": 0.7596, "epochs": 67}
+{"run": 1735, "model": "gru", "hidden": 64, "seed": 0, "corpus": "residual", "fold": 4, "name": "gru-64-s0", "train_digits": 3507, "test_digits": 454, "bits": 471.5843, "bits_per_digit": 1.0387, "epochs": 57}
+{"run": 1736, "model": "gru", "hidden": 64, "seed": 0, "corpus": "residual", "fold": 5, "name": "gru-64-s0", "train_digits": 3604, "test_digits": 357, "bits": 418.0126, "bits_per_digit": 1.1709, "epochs": 51}
+{"run": 1737, "model": "gru", "hidden": 64, "seed": 0, "corpus": "residual", "fold": 6, "name": "gru-64-s0", "train_digits": 3502, "test_digits": 459, "bits": 777.445, "bits_per_digit": 1.6938, "epochs": 51}
+{"run": 1738, "model": "gru", "hidden": 64, "seed": 0, "corpus": "residual", "fold": 7, "name": "gru-64-s0", "train_digits": 3561, "test_digits": 400, "bits": 665.3385, "bits_per_digit": 1.6633, "epochs": 64}
+{"run": 1739, "model": "gru", "hidden": 64, "seed": 0, "corpus": "residual", "fold": 8, "name": "gru-64-s0", "train_digits": 3484, "test_digits": 477, "bits": 347.8959, "bits_per_digit": 0.7293, "epochs": 45}
+{"run": 1740, "model": "gru", "hidden": 64, "seed": 0, "corpus": "residual", "fold": 9, "name": "gru-64-s0", "train_digits": 3536, "test_digits": 425, "bits": 730.1508, "bits_per_digit": 1.718, "epochs": 44}
+{"run": 1741, "model": "gru", "hidden": 64, "seed": 0, "corpus": "collage", "fold": 0, "name": "gru-64-s0", "train_digits": 10257, "test_digits": 1006, "bits": 2329.788, "bits_per_digit": 2.3159, "epochs": 18}
+{"run": 1742, "model": "gru", "hidden": 64, "seed": 0, "corpus": "collage", "fold": 1, "name": "gru-64-s0", "train_digits": 10206, "test_digits": 1057, "bits": 2296.2991, "bits_per_digit": 2.1725, "epochs": 14}
+{"run": 1743, "model": "gru", "hidden": 64, "seed": 0, "corpus": "collage", "fold": 2, "name": "gru-64-s0", "train_digits": 10257, "test_digits": 1006, "bits": 2452.7911, "bits_per_digit": 2.4382, "epochs": 14}
+{"run": 1744, "model": "gru", "hidden": 64, "seed": 0, "corpus": "collage", "fold": 3, "name": "gru-64-s0", "train_digits": 10238, "test_digits": 1025, "bits": 2405.8162, "bits_per_digit": 2.3471, "epochs": 15}
+{"run": 1745, "model": "gru", "hidden": 64, "seed": 0, "corpus": "collage", "fold": 4, "name": "gru-64-s0", "train_digits": 10036, "test_digits": 1227, "bits": 2734.62, "bits_per_digit": 2.2287, "epochs": 14}
+{"run": 1746, "model": "gru", "hidden": 64, "seed": 0, "corpus": "collage", "fold": 5, "name": "gru-64-s0", "train_digits": 10278, "test_digits": 985, "bits": 2153.619, "bits_per_digit": 2.1864, "epochs": 12}
+{"run": 1747, "model": "gru", "hidden": 64, "seed": 0, "corpus": "collage", "fold": 6, "name": "gru-64-s0", "train_digits": 9998, "test_digits": 1265, "bits": 2843.3403, "bits_per_digit": 2.2477, "epochs": 13}
+{"run": 1748, "model": "gru", "hidden": 64, "seed": 0, "corpus": "collage", "fold": 7, "name": "gru-64-s0", "train_digits": 10168, "test_digits": 1095, "bits": 2467.6973, "bits_per_digit": 2.2536, "epochs": 16}
+{"run": 1749, "model": "gru", "hidden": 64, "seed": 0, "corpus": "collage", "fold": 8, "name": "gru-64-s0", "train_digits": 9885, "test_digits": 1378, "bits": 3099.8741, "bits_per_digit": 2.2495, "epochs": 15}
+{"run": 1750, "model": "gru", "hidden": 64, "seed": 0, "corpus": "collage", "fold": 9, "name": "gru-64-s0", "train_digits": 10044, "test_digits": 1219, "bits": 2822.4986, "bits_per_digit": 2.3154, "epochs": 19}
+{"run": 1751, "model": "gru", "hidden": 128, "seed": 0, "corpus": "residual", "fold": 0, "name": "gru-128-s0", "train_digits": 3620, "test_digits": 341, "bits": 791.7047, "bits_per_digit": 2.3217, "epochs": 23}
+{"run": 1752, "model": "gru", "hidden": 128, "seed": 0, "corpus": "residual", "fold": 1, "name": "gru-128-s0", "train_digits": 3595, "test_digits": 366, "bits": 390.8964, "bits_per_digit": 1.068, "epochs": 38}
+{"run": 1753, "model": "gru", "hidden": 128, "seed": 0, "corpus": "residual", "fold": 2, "name": "gru-128-s0", "train_digits": 3568, "test_digits": 393, "bits": 927.894, "bits_per_digit": 2.3611, "epochs": 25}
+{"run": 1754, "model": "gru", "hidden": 128, "seed": 0, "corpus": "residual", "fold": 3, "name": "gru-128-s0", "train_digits": 3672, "test_digits": 289, "bits": 198.0322, "bits_per_digit": 0.6852, "epochs": 23}
+{"run": 1755, "model": "gru", "hidden": 128, "seed": 0, "corpus": "residual", "fold": 4, "name": "gru-128-s0", "train_digits": 3507, "test_digits": 454, "bits": 543.014, "bits_per_digit": 1.1961, "epochs": 39}
+{"run": 1756, "model": "gru", "hidden": 128, "seed": 0, "corpus": "residual", "fold": 5, "name": "gru-128-s0", "train_digits": 3604, "test_digits": 357, "bits": 376.586, "bits_per_digit": 1.0549, "epochs": 26}
+{"run": 1757, "model": "gru", "hidden": 128, "seed": 0, "corpus": "residual", "fold": 6, "name": "gru-128-s0", "train_digits": 3502, "test_digits": 459, "bits": 742.1377, "bits_per_digit": 1.6169, "epochs": 35}
+{"run": 1758, "model": "gru", "hidden": 128, "seed": 0, "corpus": "residual", "fold": 7, "name": "gru-128-s0", "train_digits": 3561, "test_digits": 400, "bits": 601.8391, "bits_per_digit": 1.5046, "epochs": 40}
+{"run": 1759, "model": "gru", "hidden": 128, "seed": 0, "corpus": "residual", "fold": 8, "name": "gru-128-s0", "train_digits": 3484, "test_digits": 477, "bits": 332.1568, "bits_per_digit": 0.6963, "epochs": 30}
+{"run": 1760, "model": "gru", "hidden": 128, "seed": 0, "corpus": "residual", "fold": 9, "name": "gru-128-s0", "train_digits": 3536, "test_digits": 425, "bits": 734.4099, "bits_per_digit": 1.728, "epochs": 25}
+{"run": 1761, "model": "gru", "hidden": 128, "seed": 0, "corpus": "collage", "fold": 0, "name": "gru-128-s0", "train_digits": 10257, "test_digits": 1006, "bits": 2306.5717, "bits_per_digit": 2.2928, "epochs": 10}
+{"run": 1762, "model": "gru", "hidden": 128, "seed": 0, "corpus": "collage", "fold": 1, "name": "gru-128-s0", "train_digits": 10206, "test_digits": 1057, "bits": 2310.3021, "bits_per_digit": 2.1857, "epochs": 11}
+{"run": 1763, "model": "gru", "hidden": 128, "seed": 0, "corpus": "collage", "fold": 2, "name": "gru-128-s0", "train_digits": 10257, "test_digits": 1006, "bits": 2510.899, "bits_per_digit": 2.4959, "epochs": 10}
+{"run": 1764, "model": "gru", "hidden": 128, "seed": 0, "corpus": "collage", "fold": 3, "name": "gru-128-s0", "train_digits": 10238, "test_digits": 1025, "bits": 2391.8528, "bits_per_digit": 2.3335, "epochs": 9}
+{"run": 1765, "model": "gru", "hidden": 128, "seed": 0, "corpus": "collage", "fold": 4, "name": "gru-128-s0", "train_digits": 10036, "test_digits": 1227, "bits": 2689.1299, "bits_per_digit": 2.1916, "epochs": 11}
+{"run": 1766, "model": "gru", "hidden": 128, "seed": 0, "corpus": "collage", "fold": 5, "name": "gru-128-s0", "train_digits": 10278, "test_digits": 985, "bits": 2162.1682, "bits_per_digit": 2.1951, "epochs": 8}
+{"run": 1767, "model": "gru", "hidden": 128, "seed": 0, "corpus": "collage", "fold": 6, "name": "gru-128-s0", "train_digits": 9998, "test_digits": 1265, "bits": 2786.7855, "bits_per_digit": 2.203, "epochs": 9}
+{"run": 1768, "model": "gru", "hidden": 128, "seed": 0, "corpus": "collage", "fold": 7, "name": "gru-128-s0", "train_digits": 10168, "test_digits": 1095, "bits": 2488.256, "bits_per_digit": 2.2724, "epochs": 10}
+{"run": 1769, "model": "gru", "hidden": 128, "seed": 0, "corpus": "collage", "fold": 8, "name": "gru-128-s0", "train_digits": 9885, "test_digits": 1378, "bits": 3045.1521, "bits_per_digit": 2.2098, "epochs": 10}
+{"run": 1770, "model": "gru", "hidden": 128, "seed": 0, "corpus": "collage", "fold": 9, "name": "gru-128-s0", "train_digits": 10044, "test_digits": 1219, "bits": 2729.2673, "bits_per_digit": 2.2389, "epochs": 10}
+{"run": 1771, "model": "gru", "hidden": 32, "seed": 1, "corpus": "residual", "fold": 0, "name": "gru-32-s1", "train_digits": 3620, "test_digits": 341, "bits": 774.9735, "bits_per_digit": 2.2726, "epochs": 68}
+{"run": 1772, "model": "gru", "hidden": 32, "seed": 1, "corpus": "residual", "fold": 1, "name": "gru-32-s1", "train_digits": 3595, "test_digits": 366, "bits": 377.7893, "bits_per_digit": 1.0322, "epochs": 86}
+{"run": 1773, "model": "gru", "hidden": 32, "seed": 1, "corpus": "residual", "fold": 2, "name": "gru-32-s1", "train_digits": 3568, "test_digits": 393, "bits": 1126.9118, "bits_per_digit": 2.8675, "epochs": 78}
+{"run": 1774, "model": "gru", "hidden": 32, "seed": 1, "corpus": "residual", "fold": 3, "name": "gru-32-s1", "train_digits": 3672, "test_digits": 289, "bits": 223.8159, "bits_per_digit": 0.7744, "epochs": 89}
+{"run": 1775, "model": "gru", "hidden": 32, "seed": 1, "corpus": "residual", "fold": 4, "name": "gru-32-s1", "train_digits": 3507, "test_digits": 454, "bits": 560.9611, "bits_per_digit": 1.2356, "epochs": 74}
+{"run": 1776, "model": "gru", "hidden": 32, "seed": 1, "corpus": "residual", "fold": 5, "name": "gru-32-s1", "train_digits": 3604, "test_digits": 357, "bits": 477.271, "bits_per_digit": 1.3369, "epochs": 79}
+{"run": 1777, "model": "gru", "hidden": 32, "seed": 1, "corpus": "residual", "fold": 6, "name": "gru-32-s1", "train_digits": 3502, "test_digits": 459, "bits": 768.9717, "bits_per_digit": 1.6753, "epochs": 70}
+{"run": 1778, "model": "gru", "hidden": 32, "seed": 1, "corpus": "residual", "fold": 7, "name": "gru-32-s1", "train_digits": 3561, "test_digits": 400, "bits": 626.9834, "bits_per_digit": 1.5675, "epochs": 89}
+{"run": 1779, "model": "gru", "hidden": 32, "seed": 1, "corpus": "residual", "fold": 8, "name": "gru-32-s1", "train_digits": 3484, "test_digits": 477, "bits": 447.371, "bits_per_digit": 0.9379, "epochs": 79}
+{"run": 1780, "model": "gru", "hidden": 32, "seed": 1, "corpus": "residual", "fold": 9, "name": "gru-32-s1", "train_digits": 3536, "test_digits": 425, "bits": 762.2732, "bits_per_digit": 1.7936, "epochs": 55}
+{"run": 1781, "model": "gru", "hidden": 32, "seed": 1, "corpus": "collage", "fold": 0, "name": "gru-32-s1", "train_digits": 10257, "test_digits": 1006, "bits": 2348.0176, "bits_per_digit": 2.334, "epochs": 25}
+{"run": 1782, "model": "gru", "hidden": 32, "seed": 1, "corpus": "collage", "fold": 1, "name": "gru-32-s1", "train_digits": 10206, "test_digits": 1057, "bits": 2345.5367, "bits_per_digit": 2.2191, "epochs": 20}
+{"run": 1783, "model": "gru", "hidden": 32, "seed": 1, "corpus": "collage", "fold": 2, "name": "gru-32-s1", "train_digits": 10257, "test_digits": 1006, "bits": 2466.422, "bits_per_digit": 2.4517, "epochs": 32}
+{"run": 1784, "model": "gru", "hidden": 32, "seed": 1, "corpus": "collage", "fold": 3, "name": "gru-32-s1", "train_digits": 10238, "test_digits": 1025, "bits": 2515.8619, "bits_per_digit": 2.4545, "epochs": 31}
+{"run": 1785, "model": "gru", "hidden": 32, "seed": 1, "corpus": "collage", "fold": 4, "name": "gru-32-s1", "train_digits": 10036, "test_digits": 1227, "bits": 2705.5107, "bits_per_digit": 2.205, "epochs": 24}
+{"run": 1786, "model": "gru", "hidden": 32, "seed": 1, "corpus": "collage", "fold": 5, "name": "gru-32-s1", "train_digits": 10278, "test_digits": 985, "bits": 2178.0849, "bits_per_digit": 2.2113, "epochs": 32}
+{"run": 1787, "model": "gru", "hidden": 32, "seed": 1, "corpus": "collage", "fold": 6, "name": "gru-32-s1", "train_digits": 9998, "test_digits": 1265, "bits": 2969.1503, "bits_per_digit": 2.3472, "epochs": 33}
+{"run": 1788, "model": "gru", "hidden": 32, "seed": 1, "corpus": "collage", "fold": 7, "name": "gru-32-s1", "train_digits": 10168, "test_digits": 1095, "bits": 2627.5078, "bits_per_digit": 2.3996, "epochs": 26}
+{"run": 1789, "model": "gru", "hidden": 32, "seed": 1, "corpus": "collage", "fold": 8, "name": "gru-32-s1", "train_digits": 9885, "test_digits": 1378, "bits": 3238.5459, "bits_per_digit": 2.3502, "epochs": 22}
+{"run": 1790, "model": "gru", "hidden": 32, "seed": 1, "corpus": "collage", "fold": 9, "name": "gru-32-s1", "train_digits": 10044, "test_digits": 1219, "bits": 2883.5216, "bits_per_digit": 2.3655, "epochs": 35}
+{"run": 1791, "model": "gru", "hidden": 64, "seed": 1, "corpus": "residual", "fold": 0, "name": "gru-64-s1", "train_digits": 3620, "test_digits": 341, "bits": 732.5821, "bits_per_digit": 2.1483, "epochs": 32}
+{"run": 1792, "model": "gru", "hidden": 64, "seed": 1, "corpus": "residual", "fold": 1, "name": "gru-64-s1", "train_digits": 3595, "test_digits": 366, "bits": 331.2776, "bits_per_digit": 0.9051, "epochs": 34}
+{"run": 1793, "model": "gru", "hidden": 64, "seed": 1, "corpus": "residual", "fold": 2, "name": "gru-64-s1", "train_digits": 3568, "test_digits": 393, "bits": 1075.82, "bits_per_digit": 2.7375, "epochs": 33}
+{"run": 1794, "model": "gru", "hidden": 64, "seed": 1, "corpus": "residual", "fold": 3, "name": "gru-64-s1", "train_digits": 3672, "test_digits": 289, "bits": 231.8328, "bits_per_digit": 0.8022, "epochs": 57}
+{"run": 1795, "model": "gru", "hidden": 64, "seed": 1, "corpus": "residual", "fold": 4, "name": "gru-64-s1", "train_digits": 3507, "test_digits": 454, "bits": 472.7689, "bits_per_digit": 1.0413, "epochs": 47}
+{"run": 1796, "model": "gru", "hidden": 64, "seed": 1, "corpus": "residual", "fold": 5, "name": "gru-64-s1", "train_digits": 3604, "test_digits": 357, "bits": 423.3113, "bits_per_digit": 1.1857, "epochs": 42}
+{"run": 1797, "model": "gru", "hidden": 64, "seed": 1, "corpus": "residual", "fold": 6, "name": "gru-64-s1", "train_digits": 3502, "test_digits": 459, "bits": 791.0928, "bits_per_digit": 1.7235, "epochs": 48}
+{"run": 1798, "model": "gru", "hidden": 64, "seed": 1, "corpus": "residual", "fold": 7, "name": "gru-64-s1", "train_digits": 3561, "test_digits": 400, "bits": 567.1718, "bits_per_digit": 1.4179, "epochs": 36}
+{"run": 1799, "model": "gru", "hidden": 64, "seed": 1, "corpus": "residual", "fold": 8, "name": "gru-64-s1", "train_digits": 3484, "test_digits": 477, "bits": 324.2629, "bits_per_digit": 0.6798, "epochs": 47}
+{"run": 1800, "model": "gru", "hidden": 64, "seed": 1, "corpus": "residual", "fold": 9, "name": "gru-64-s1", "train_digits": 3536, "test_digits": 425, "bits": 943.652, "bits_per_digit": 2.2204, "epochs": 64}
+{"run": 1801, "model": "gru", "hidden": 64, "seed": 1, "corpus": "collage", "fold": 0, "name": "gru-64-s1", "train_digits": 10257, "test_digits": 1006, "bits": 2278.1309, "bits_per_digit": 2.2645, "epochs": 17}
+{"run": 1802, "model": "gru", "hidden": 64, "seed": 1, "corpus": "collage", "fold": 1, "name": "gru-64-s1", "train_digits": 10206, "test_digits": 1057, "bits": 2337.9465, "bits_per_digit": 2.2119, "epochs": 13}
+{"run": 1803, "model": "gru", "hidden": 64, "seed": 1, "corpus": "collage", "fold": 2, "name": "gru-64-s1", "train_digits": 10257, "test_digits": 1006, "bits": 2412.2554, "bits_per_digit": 2.3979, "epochs": 13}
+{"run": 1804, "model": "gru", "hidden": 64, "seed": 1, "corpus": "collage", "fold": 3, "name": "gru-64-s1", "train_digits": 10238, "test_digits": 1025, "bits": 2378.489, "bits_per_digit": 2.3205, "epochs": 13}
+{"run": 1805, "model": "gru", "hidden": 64, "seed": 1, "corpus": "collage", "fold": 4, "name": "gru-64-s1", "train_digits": 10036, "test_digits": 1227, "bits": 2696.7873, "bits_per_digit": 2.1979, "epochs": 14}
+{"run": 1806, "model": "gru", "hidden": 64, "seed": 1, "corpus": "collage", "fold": 5, "name": "gru-64-s1", "train_digits": 10278, "test_digits": 985, "bits": 2156.1248, "bits_per_digit": 2.189, "epochs": 17}
+{"run": 1807, "model": "gru", "hidden": 64, "seed": 1, "corpus": "collage", "fold": 6, "name": "gru-64-s1", "train_digits": 9998, "test_digits": 1265, "bits": 2800.4958, "bits_per_digit": 2.2138, "epochs": 13}
+{"run": 1808, "model": "gru", "hidden": 64, "seed": 1, "corpus": "collage", "fold": 7, "name": "gru-64-s1", "train_digits": 10168, "test_digits": 1095, "bits": 2472.694, "bits_per_digit": 2.2582, "epochs": 15}
+{"run": 1809, "model": "gru", "hidden": 64, "seed": 1, "corpus": "collage", "fold": 8, "name": "gru-64-s1", "train_digits": 9885, "test_digits": 1378, "bits": 3123.4852, "bits_per_digit": 2.2667, "epochs": 15}
+{"run": 1810, "model": "gru", "hidden": 64, "seed": 1, "corpus": "collage", "fold": 9, "name": "gru-64-s1", "train_digits": 10044, "test_digits": 1219, "bits": 2738.0393, "bits_per_digit": 2.2461, "epochs": 13}
+{"run": 1811, "model": "gru", "hidden": 128, "seed": 1, "corpus": "residual", "fold": 0, "name": "gru-128-s1", "train_digits": 3620, "test_digits": 341, "bits": 815.632, "bits_per_digit": 2.3919, "epochs": 30}
+{"run": 1812, "model": "gru", "hidden": 128, "seed": 1, "corpus": "residual", "fold": 1, "name": "gru-128-s1", "train_digits": 3595, "test_digits": 366, "bits": 369.5101, "bits_per_digit": 1.0096, "epochs": 25}
+{"run": 1813, "model": "gru", "hidden": 128, "seed": 1, "corpus": "residual", "fold": 2, "name": "gru-128-s1", "train_digits": 3568, "test_digits": 393, "bits": 955.4468, "bits_per_digit": 2.4312, "epochs": 22}
+{"run": 1814, "model": "gru", "hidden": 128, "seed": 1, "corpus": "residual", "fold": 3, "name": "gru-128-s1", "train_digits": 3672, "test_digits": 289, "bits": 189.0956, "bits_per_digit": 0.6543, "epochs": 32}
+{"run": 1815, "model": "gru", "hidden": 128, "seed": 1, "corpus": "residual", "fold": 4, "name": "gru-128-s1", "train_digits": 3507, "test_digits": 454, "bits": 475.7542, "bits_per_digit": 1.0479, "epochs": 33}
+{"run": 1816, "model": "gru", "hidden": 128, "seed": 1, "corpus": "residual", "fold": 5, "name": "gru-128-s1", "train_digits": 3604, "test_digits": 357, "bits": 422.5602, "bits_per_digit": 1.1836, "epochs": 35}
+{"run": 1817, "model": "gru", "hidden": 128, "seed": 1, "corpus": "residual", "fold": 6, "name": "gru-128-s1", "train_digits": 3502, "test_digits": 459, "bits": 905.9636, "bits_per_digit": 1.9738, "epochs": 38}
+{"run": 1818, "model": "gru", "hidden": 128, "seed": 1, "corpus": "residual", "fold": 7, "name": "gru-128-s1", "train_digits": 3561, "test_digits": 400, "bits": 547.0068, "bits_per_digit": 1.3675, "epochs": 28}
+{"run": 1819, "model": "gru", "hidden": 128, "seed": 1, "corpus": "residual", "fold": 8, "name": "gru-128-s1", "train_digits": 3484, "test_digits": 477, "bits": 293.5985, "bits_per_digit": 0.6155, "epochs": 24}
+{"run": 1820, "model": "gru", "hidden": 128, "seed": 1, "corpus": "residual", "fold": 9, "name": "gru-128-s1", "train_digits": 3536, "test_digits": 425, "bits": 750.9001, "bits_per_digit": 1.7668, "epochs": 25}
+{"run": 1821, "model": "gru", "hidden": 128, "seed": 1, "corpus": "collage", "fold": 0, "name": "gru-128-s1", "train_digits": 10257, "test_digits": 1006, "bits": 2239.8799, "bits_per_digit": 2.2265, "epochs": 7}
+{"run": 1822, "model": "gru", "hidden": 128, "seed": 1, "corpus": "collage", "fold": 1, "name": "gru-128-s1", "train_digits": 10206, "test_digits": 1057, "bits": 2265.9821, "bits_per_digit": 2.1438, "epochs": 9}
+{"run": 1823, "model": "gru", "hidden": 128, "seed": 1, "corpus": "collage", "fold": 2, "name": "gru-128-s1", "train_digits": 10257, "test_digits": 1006, "bits": 2470.8134, "bits_per_digit": 2.4561, "epochs": 9}
+{"run": 1824, "model": "gru", "hidden": 128, "seed": 1, "corpus": "collage", "fold": 3, "name": "gru-128-s1", "train_digits": 10238, "test_digits": 1025, "bits": 2346.7115, "bits_per_digit": 2.2895, "epochs": 8}
+{"run": 1825, "model": "gru", "hidden": 128, "seed": 1, "corpus": "collage", "fold": 4, "name": "gru-128-s1", "train_digits": 10036, "test_digits": 1227, "bits": 2676.4916, "bits_per_digit": 2.1813, "epochs": 9}
+{"run": 1826, "model": "gru", "hidden": 128, "seed": 1, "corpus": "collage", "fold": 5, "name": "gru-128-s1", "train_digits": 10278, "test_digits": 985, "bits": 2074.2665, "bits_per_digit": 2.1059, "epochs": 9}
+{"run": 1827, "model": "gru", "hidden": 128, "seed": 1, "corpus": "collage", "fold": 6, "name": "gru-128-s1", "train_digits": 9998, "test_digits": 1265, "bits": 2834.0607, "bits_per_digit": 2.2404, "epochs": 9}
+{"run": 1828, "model": "gru", "hidden": 128, "seed": 1, "corpus": "collage", "fold": 7, "name": "gru-128-s1", "train_digits": 10168, "test_digits": 1095, "bits": 2495.2529, "bits_per_digit": 2.2788, "epochs": 8}
+{"run": 1829, "model": "gru", "hidden": 128, "seed": 1, "corpus": "collage", "fold": 8, "name": "gru-128-s1", "train_digits": 9885, "test_digits": 1378, "bits": 3135.7303, "bits_per_digit": 2.2756, "epochs": 8}
+{"run": 1830, "model": "gru", "hidden": 128, "seed": 1, "corpus": "collage", "fold": 9, "name": "gru-128-s1", "train_digits": 10044, "test_digits": 1219, "bits": 2701.6674, "bits_per_digit": 2.2163, "epochs": 9}
+{"run": 1831, "model": "gru", "hidden": 32, "seed": 2, "corpus": "residual", "fold": 0, "name": "gru-32-s2", "train_digits": 3620, "test_digits": 341, "bits": 862.4401, "bits_per_digit": 2.5291, "epochs": 69}
+{"run": 1832, "model": "gru", "hidden": 32, "seed": 2, "corpus": "residual", "fold": 1, "name": "gru-32-s2", "train_digits": 3595, "test_digits": 366, "bits": 418.2373, "bits_per_digit": 1.1427, "epochs": 67}
+{"run": 1833, "model": "gru", "hidden": 32, "seed": 2, "corpus": "residual", "fold": 2, "name": "gru-32-s2", "train_digits": 3568, "test_digits": 393, "bits": 1041.7188, "bits_per_digit": 2.6507, "epochs": 48}
+{"run": 1834, "model": "gru", "hidden": 32, "seed": 2, "corpus": "residual", "fold": 3, "name": "gru-32-s2", "train_digits": 3672, "test_digits": 289, "bits": 237.2893, "bits_per_digit": 0.8211, "epochs": 67}
+{"run": 1835, "model": "gru", "hidden": 32, "seed": 2, "corpus": "residual", "fold": 4, "name": "gru-32-s2", "train_digits": 3507, "test_digits": 454, "bits": 576.1556, "bits_per_digit": 1.2691, "epochs": 100}
+{"run": 1836, "model": "gru", "hidden": 32, "seed": 2, "corpus": "residual", "fold": 5, "name": "gru-32-s2", "train_digits": 3604, "test_digits": 357, "bits": 411.4484, "bits_per_digit": 1.1525, "epochs": 87}
+{"run": 1837, "model": "gru", "hidden": 32, "seed": 2, "corpus": "residual", "fold": 6, "name": "gru-32-s2", "train_digits": 3502, "test_digits": 459, "bits": 706.7408, "bits_per_digit": 1.5397, "epochs": 56}
+{"run": 1838, "model": "gru", "hidden": 32, "seed": 2, "corpus": "residual", "fold": 7, "name": "gru-32-s2", "train_digits": 3561, "test_digits": 400, "bits": 660.5014, "bits_per_digit": 1.6513, "epochs": 99}
+{"run": 1839, "model": "gru", "hidden": 32, "seed": 2, "corpus": "residual", "fold": 8, "name": "gru-32-s2", "train_digits": 3484, "test_digits": 477, "bits": 421.3298, "bits_per_digit": 0.8833, "epochs": 73}
+{"run": 1840, "model": "gru", "hidden": 32, "seed": 2, "corpus": "residual", "fold": 9, "name": "gru-32-s2", "train_digits": 3536, "test_digits": 425, "bits": 774.4607, "bits_per_digit": 1.8223, "epochs": 77}
+{"run": 1841, "model": "gru", "hidden": 32, "seed": 2, "corpus": "collage", "fold": 0, "name": "gru-32-s2", "train_digits": 10257, "test_digits": 1006, "bits": 2391.5654, "bits_per_digit": 2.3773, "epochs": 28}
+{"run": 1842, "model": "gru", "hidden": 32, "seed": 2, "corpus": "collage", "fold": 1, "name": "gru-32-s2", "train_digits": 10206, "test_digits": 1057, "bits": 2428.5173, "bits_per_digit": 2.2976, "epochs": 21}
+{"run": 1843, "model": "gru", "hidden": 32, "seed": 2, "corpus": "collage", "fold": 2, "name": "gru-32-s2", "train_digits": 10257, "test_digits": 1006, "bits": 2639.3359, "bits_per_digit": 2.6236, "epochs": 37}
+{"run": 1844, "model": "gru", "hidden": 32, "seed": 2, "corpus": "collage", "fold": 3, "name": "gru-32-s2", "train_digits": 10238, "test_digits": 1025, "bits": 2495.3196, "bits_per_digit": 2.4345, "epochs": 34}
+{"run": 1845, "model": "gru", "hidden": 32, "seed": 2, "corpus": "collage", "fold": 4, "name": "gru-32-s2", "train_digits": 10036, "test_digits": 1227, "bits": 2768.0825, "bits_per_digit": 2.256, "epochs": 25}
+{"run": 1846, "model": "gru", "hidden": 32, "seed": 2, "corpus": "collage", "fold": 5, "name": "gru-32-s2", "train_digits": 10278, "test_digits": 985, "bits": 2146.5237, "bits_per_digit": 2.1792, "epochs": 23}
+{"run": 1847, "model": "gru", "hidden": 32, "seed": 2, "corpus": "collage", "fold": 6, "name": "gru-32-s2", "train_digits": 9998, "test_digits": 1265, "bits": 2952.5641, "bits_per_digit": 2.334, "epochs": 22}
+{"run": 1848, "model": "gru", "hidden": 32, "seed": 2, "corpus": "collage", "fold": 7, "name": "gru-32-s2", "train_digits": 10168, "test_digits": 1095, "bits": 2557.5126, "bits_per_digit": 2.3356, "epochs": 18}
+{"run": 1849, "model": "gru", "hidden": 32, "seed": 2, "corpus": "collage", "fold": 8, "name": "gru-32-s2", "train_digits": 9885, "test_digits": 1378, "bits": 3289.9865, "bits_per_digit": 2.3875, "epochs": 34}
+{"run": 1850, "model": "gru", "hidden": 32, "seed": 2, "corpus": "collage", "fold": 9, "name": "gru-32-s2", "train_digits": 10044, "test_digits": 1219, "bits": 2816.4442, "bits_per_digit": 2.3105, "epochs": 22}
+{"run": 1851, "model": "gru", "hidden": 64, "seed": 2, "corpus": "residual", "fold": 0, "name": "gru-64-s2", "train_digits": 3620, "test_digits": 341, "bits": 784.1938, "bits_per_digit": 2.2997, "epochs": 41}
+{"run": 1852, "model": "gru", "hidden": 64, "seed": 2, "corpus": "residual", "fold": 1, "name": "gru-64-s2", "train_digits": 3595, "test_digits": 366, "bits": 375.3449, "bits_per_digit": 1.0255, "epochs": 36}
+{"run": 1853, "model": "gru", "hidden": 64, "seed": 2, "corpus": "residual", "fold": 2, "name": "gru-64-s2", "train_digits": 3568, "test_digits": 393, "bits": 1023.2389, "bits_per_digit": 2.6037, "epochs": 40}
+{"run": 1854, "model": "gru", "hidden": 64, "seed": 2, "corpus": "residual", "fold": 3, "name": "gru-64-s2", "train_digits": 3672, "test_digits": 289, "bits": 244.6545, "bits_per_digit": 0.8466, "epochs": 50}
+{"run": 1855, "model": "gru", "hidden": 64, "seed": 2, "corpus": "residual", "fold": 4, "name": "gru-64-s2", "train_digits": 3507, "test_digits": 454, "bits": 516.29, "bits_per_digit": 1.1372, "epochs": 76}
+{"run": 1856, "model": "gru", "hidden": 64, "seed": 2, "corpus": "residual", "fold": 5, "name": "gru-64-s2", "train_digits": 3604, "test_digits": 357, "bits": 434.9178, "bits_per_digit": 1.2183, "epochs": 58}
+{"run": 1857, "model": "gru", "hidden": 64, "seed": 2, "corpus": "residual", "fold": 6, "name": "gru-64-s2", "train_digits": 3502, "test_digits": 459, "bits": 817.1308, "bits_per_digit": 1.7802, "epochs": 42}
+{"run": 1858, "model": "gru", "hidden": 64, "seed": 2, "corpus": "residual", "fold": 7, "name": "gru-64-s2", "train_digits": 3561, "test_digits": 400, "bits": 545.4929, "bits_per_digit": 1.3637, "epochs": 48}
+{"run": 1859, "model": "gru", "hidden": 64, "seed": 2, "corpus": "residual", "fold": 8, "name": "gru-64-s2", "train_digits": 3484, "test_digits": 477, "bits": 341.1404, "bits_per_digit": 0.7152, "epochs": 47}
+{"run": 1860, "model": "gru", "hidden": 64, "seed": 2, "corpus": "residual", "fold": 9, "name": "gru-64-s2", "train_digits": 3536, "test_digits": 425, "bits": 662.2136, "bits_per_digit": 1.5581, "epochs": 36}
+{"run": 1861, "model": "gru", "hidden": 64, "seed": 2, "corpus": "collage", "fold": 0, "name": "gru-64-s2", "train_digits": 10257, "test_digits": 1006, "bits": 2310.994, "bits_per_digit": 2.2972, "epochs": 18}
+{"run": 1862, "model": "gru", "hidden": 64, "seed": 2, "corpus": "collage", "fold": 1, "name": "gru-64-s2", "train_digits": 10206, "test_digits": 1057, "bits": 2303.416, "bits_per_digit": 2.1792, "epochs": 17}
+{"run": 1863, "model": "gru", "hidden": 64, "seed": 2, "corpus": "collage", "fold": 2, "name": "gru-64-s2", "train_digits": 10257, "test_digits": 1006, "bits": 2477.4422, "bits_per_digit": 2.4627, "epochs": 15}
+{"run": 1864, "model": "gru", "hidden": 64, "seed": 2, "corpus": "collage", "fold": 3, "name": "gru-64-s2", "train_digits": 10238, "test_digits": 1025, "bits": 2366.8059, "bits_per_digit": 2.3091, "epochs": 15}
+{"run": 1865, "model": "gru", "hidden": 64, "seed": 2, "corpus": "collage", "fold": 4, "name": "gru-64-s2", "train_digits": 10036, "test_digits": 1227, "bits": 2748.4931, "bits_per_digit": 2.24, "epochs": 14}
+{"run": 1866, "model": "gru", "hidden": 64, "seed": 2, "corpus": "collage", "fold": 5, "name": "gru-64-s2", "train_digits": 10278, "test_digits": 985, "bits": 2164.445, "bits_per_digit": 2.1974, "epochs": 13}
+{"run": 1867, "model": "gru", "hidden": 64, "seed": 2, "corpus": "collage", "fold": 6, "name": "gru-64-s2", "train_digits": 9998, "test_digits": 1265, "bits": 2834.8005, "bits_per_digit": 2.2409, "epochs": 16}
+{"run": 1868, "model": "gru", "hidden": 64, "seed": 2, "corpus": "collage", "fold": 7, "name": "gru-64-s2", "train_digits": 10168, "test_digits": 1095, "bits": 2479.0223, "bits_per_digit": 2.2639, "epochs": 14}
+{"run": 1869, "model": "gru", "hidden": 64, "seed": 2, "corpus": "collage", "fold": 8, "name": "gru-64-s2", "train_digits": 9885, "test_digits": 1378, "bits": 3135.3418, "bits_per_digit": 2.2753, "epochs": 14}
+{"run": 1870, "model": "gru", "hidden": 64, "seed": 2, "corpus": "collage", "fold": 9, "name": "gru-64-s2", "train_digits": 10044, "test_digits": 1219, "bits": 2756.6712, "bits_per_digit": 2.2614, "epochs": 20}
+{"run": 1871, "model": "gru", "hidden": 128, "seed": 2, "corpus": "residual", "fold": 0, "name": "gru-128-s2", "train_digits": 3620, "test_digits": 341, "bits": 810.7669, "bits_per_digit": 2.3776, "epochs": 31}
+{"run": 1872, "model": "gru", "hidden": 128, "seed": 2, "corpus": "residual", "fold": 1, "name": "gru-128-s2", "train_digits": 3595, "test_digits": 366, "bits": 364.2865, "bits_per_digit": 0.9953, "epochs": 35}
+{"run": 1873, "model": "gru", "hidden": 128, "seed": 2, "corpus": "residual", "fold": 2, "name": "gru-128-s2", "train_digits": 3568, "test_digits": 393, "bits": 1147.73, "bits_per_digit": 2.9204, "epochs": 33}
+{"run": 1874, "model": "gru", "hidden": 128, "seed": 2, "corpus": "residual", "fold": 3, "name": "gru-128-s2", "train_digits": 3672, "test_digits": 289, "bits": 196.261, "bits_per_digit": 0.6791, "epochs": 50}
+{"run": 1875, "model": "gru", "hidden": 128, "seed": 2, "corpus": "residual", "fold": 4, "name": "gru-128-s2", "train_digits": 3507, "test_digits": 454, "bits": 480.7873, "bits_per_digit": 1.059, "epochs": 31}
+{"run": 1876, "model": "gru", "hidden": 128, "seed": 2, "corpus": "residual", "fold": 5, "name": "gru-128-s2", "train_digits": 3604, "test_digits": 357, "bits": 419.0597, "bits_per_digit": 1.1738, "epochs": 31}
+{"run": 1877, "model": "gru", "hidden": 128, "seed": 2, "corpus": "residual", "fold": 6, "name": "gru-128-s2", "train_digits": 3502, "test_digits": 459, "bits": 727.3356, "bits_per_digit": 1.5846, "epochs": 24}
+{"run": 1878, "model": "gru", "hidden": 128, "seed": 2, "corpus": "residual", "fold": 7, "name": "gru-128-s2", "train_digits": 3561, "test_digits": 400, "bits": 523.3921, "bits_per_digit": 1.3085, "epochs": 44}
+{"run": 1879, "model": "gru", "hidden": 128, "seed": 2, "corpus": "residual", "fold": 8, "name": "gru-128-s2", "train_digits": 3484, "test_digits": 477, "bits": 355.8802, "bits_per_digit": 0.7461, "epochs": 40}
+{"run": 1880, "model": "gru", "hidden": 128, "seed": 2, "corpus": "residual", "fold": 9, "name": "gru-128-s2", "train_digits": 3536, "test_digits": 425, "bits": 751.479, "bits_per_digit": 1.7682, "epochs": 31}
+{"run": 1881, "model": "gru", "hidden": 128, "seed": 2, "corpus": "collage", "fold": 0, "name": "gru-128-s2", "train_digits": 10257, "test_digits": 1006, "bits": 2259.4978, "bits_per_digit": 2.246, "epochs": 9}
+{"run": 1882, "model": "gru", "hidden": 128, "seed": 2, "corpus": "collage", "fold": 1, "name": "gru-128-s2", "train_digits": 10206, "test_digits": 1057, "bits": 2285.6265, "bits_per_digit": 2.1624, "epochs": 9}
+{"run": 1883, "model": "gru", "hidden": 128, "seed": 2, "corpus": "collage", "fold": 2, "name": "gru-128-s2", "train_digits": 10257, "test_digits": 1006, "bits": 2483.2375, "bits_per_digit": 2.4684, "epochs": 10}
+{"run": 1884, "model": "gru", "hidden": 128, "seed": 2, "corpus": "collage", "fold": 3, "name": "gru-128-s2", "train_digits": 10238, "test_digits": 1025, "bits": 2341.5057, "bits_per_digit": 2.2844, "epochs": 9}
+{"run": 1885, "model": "gru", "hidden": 128, "seed": 2, "corpus": "collage", "fold": 4, "name": "gru-128-s2", "train_digits": 10036, "test_digits": 1227, "bits": 2690.2759, "bits_per_digit": 2.1926, "epochs": 9}
+{"run": 1886, "model": "gru", "hidden": 128, "seed": 2, "corpus": "collage", "fold": 5, "name": "gru-128-s2", "train_digits": 10278, "test_digits": 985, "bits": 2098.9296, "bits_per_digit": 2.1309, "epochs": 10}
+{"run": 1887, "model": "gru", "hidden": 128, "seed": 2, "corpus": "collage", "fold": 6, "name": "gru-128-s2", "train_digits": 9998, "test_digits": 1265, "bits": 2930.5791, "bits_per_digit": 2.3167, "epochs": 10}
+{"run": 1888, "model": "gru", "hidden": 128, "seed": 2, "corpus": "collage", "fold": 7, "name": "gru-128-s2", "train_digits": 10168, "test_digits": 1095, "bits": 2515.8941, "bits_per_digit": 2.2976, "epochs": 10}
+{"run": 1889, "model": "gru", "hidden": 128, "seed": 2, "corpus": "collage", "fold": 8, "name": "gru-128-s2", "train_digits": 9885, "test_digits": 1378, "bits": 3102.3151, "bits_per_digit": 2.2513, "epochs": 11}
+{"run": 1890, "model": "gru", "hidden": 128, "seed": 2, "corpus": "collage", "fold": 9, "name": "gru-128-s2", "train_digits": 10044, "test_digits": 1219, "bits": 2712.7304, "bits_per_digit": 2.2254, "epochs": 9}

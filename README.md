@@ -10,6 +10,12 @@ predict text they have not seen, and has them write new books in what they learn
 also runs on control texts (shuffled digits, random digits, English and German written as digits), so each
 number can be read against something.
 
+**Where the digits come from.** On 10/12/2026 a post on r/TibiaMMO by
+[u/001745506493](https://www.reddit.com/user/001745506493/) showed that most of the
+digits are pieces of four numbers from a scientific calculator: type 1 and press tan, sin, dms
+and ln in degree mode. Stage 3 tests that hypothesis against random numbers and other calculator
+recipes, and asks what is left in the books once the calculator is taken out.
+
 **Current results: [`results/SUMMARY.md`](results/SUMMARY.md).**
 
 ## What a score means
@@ -26,8 +32,12 @@ repeated blocks is also very predictable. The controls are there to tell these a
 1. **Reading** (70 steps). The model starts empty and reads one Hellgate book per step. Each book
    is scored *before* the model reads it, so the curve shows how much each new book was already
    predictable from the ones before. After reading, the model writes one new book.
-2. **Experiments** (1470 runs). Each run trains one model (n-gram orders 1 to 12, or a small GRU)
+2. **Experiments** (1890 runs). Each run trains one model (n-gram orders 1 to 12, or a small GRU)
    on 9 of 10 folds of one corpus and scores it on the held-out fold. Each run writes one book.
+3. **Calculator test.** A model that has read only the four calculator numbers scores the books,
+   against 1000 sets of random numbers, every other 4-key recipe and 99 other starting numbers.
+   Two more corpora go through stage 2: `residual` (the books without the calculator pieces) and
+   `collage` (the calculator pieces swapped for random ones).
 
 Details: [`docs/method.md`](docs/method.md).
 
@@ -36,9 +46,9 @@ Details: [`docs/method.md`](docs/method.md).
 ```
 data/        fixed inputs: the 70 Hellgate books and the English and German control texts
 library/     read.json: Hellgate books read so far; written.json: books the models wrote
-results/     reading/curve.jsonl, runs/runs.jsonl (append only) and SUMMARY.md (generated)
+results/     reading/curve.jsonl, runs/runs.jsonl (append only), calculator/ and SUMMARY.md (generated)
 docs/        method.md
-src/b469/    corpus/ (books, controls, folds), models/ (n-gram, GRU), stages/ (reading, experiments)
+src/b469/    corpus/ (books, controls, calculator, folds), models/ (n-gram, GRU), stages/ (reading, experiments, calculator)
 tests/
 ```
 
@@ -51,6 +61,7 @@ uv sync --extra neural      # torch (CPU) is only needed for the GRU runs
 uv run b469 status
 uv run b469 rebuild         # redo every step done so far; the files come out identical
 uv run b469 run 341         # redo one experiment and print its score
+uv run b469 calculator      # redo the calculator test (a few minutes)
 uv run pytest
 ```
 

@@ -14,7 +14,7 @@ def test_controls_keep_book_lengths():
         texts = corpus.corpus(name)
         assert len(texts) == 70
         assert all(t == "" or t.isdigit() for t in texts)
-        if name != "dedup":
+        if name not in ("dedup", "residual"):
             assert [len(t) for t in texts] == lengths, name
 
 

@@ -14,7 +14,8 @@ guess.
 
 ## Corpora
 
-Every model runs on seven corpora, each with one text per Hellgate book.
+Every model runs on seven corpora, each with one text per Hellgate book, and on the two
+calculator corpora of stage 3.
 
 | corpus | what it is | what it tells |
 |---|---|---|
@@ -52,7 +53,78 @@ they trust contexts seen only once or twice. This is visible on `shuffled` early
 The 70 books are split once into 10 fixed folds of 7 books. A run trains one model on 9 folds of
 one corpus and scores the 10th. The plan (`b469.stages.experiments.plan`) lists all
 12 + 9 model settings × 7 corpora × 10 folds = 1470 runs: every n-gram order first, then the
-GRUs one seed at a time. Each run appends one line to `results/runs/runs.jsonl`.
+GRUs one seed at a time. The two calculator corpora of stage 3 add 21 × 2 × 10 = 420 runs in
+the same order, numbered 1471 to 1890. Each run appends one line to `results/runs/runs.jsonl`.
+
+## Stage 3: the calculator hypothesis
+
+On 10/12/2026 a post on r/TibiaMMO by [u/001745506493](https://www.reddit.com/user/001745506493/) showed where many of the digits come from: a scientific
+calculator in degree mode. Type 1 and press tan, sin, dms and ln; the four numbers on screen, at
+33 significant digits, appear in pieces all over the books. `b469.corpus.calculator` computes
+those numbers in pure Python (`decimal`), rounding to 33 digits after every key as a display
+does:
+
+```
+tan  174550649282175857651288952197278
+sin  304648349434350816709042159561145
+dms  109673405796366294015255177442012
+ln   911800364672435345275601996847709
+```
+
+A digit of a book is *covered* when it lies inside a piece of 4+ digits found in these numbers.
+
+### Test 1: what the books already share with the calculator (`b469 calculator`)
+
+A model that has read nothing but four numbers scores the 70 books. The candidates are the
+hypothesis and three kinds of rival: 1000 sets of four random 33-digit numbers; every other
+sequence of 4 keys among tan, sin, cos, dms, ln and log after typing 1 (the recipes someone
+searching a calculator could have tried); and the same 4 keys after typing 2 to 100. Each
+candidate gets the share of book digits covered by pieces of 4, 6 and 8+ digits, and the bits
+per digit of an order-6 n-gram trained only on its numbers. Results:
+`results/calculator/test.json` and, one line per candidate, `results/calculator/candidates.jsonl`.
+
+### Test 2: two more corpora in stage 2 (runs 1471-1890)
+
+| corpus | what it is | what it tells |
+|---|---|---|
+| `residual` | `real` minus every covered digit | whether anything learnable is left once the calculator is removed |
+| `collage` | `real` with each covered stretch refilled, at the same length, by random 4-12 digit pieces of the four numbers | whether the choice and order of the pieces is itself predictable |
+
+Every model of stage 2 runs on both, on the same 10 folds. They are appended after run 1470,
+so the earlier run numbers do not change.
+
+### Predictions, written before any of these runs
+
+1. Test 1: the hypothesis covers more of the books, at every piece length, than all 1000
+   random sets and all 99 other starting numbers (p = 1/1001 and 1/100). Among the other key
+   recipes, the ones that beat it or come close share three of its four numbers (for example
+   1 tan sin dms log).
+2. `residual`: if the calculator explains all the structure, the best model on `residual`
+   scores about what `ngram-1` scores on it (digit frequencies only). We expect it **not** to:
+   blocks such as `56114519`, in 31 books and absent from the four numbers, should keep it well
+   below `ngram-1`. That would point to a second source, not to a message.
+3. `collage`: the books reuse the same pieces in the same order, so `real` should score clearly
+   better than `collage`. That would show the copying has an order, not that the order means
+   anything.
+
+None of these tests can show that the books carry a message, or that they do not. They measure
+where the digits come from and how much order is left.
+
+### Results
+
+The numbers are in `results/SUMMARY.md`; this is how each prediction came out.
+
+1. **Held.** No rival matched the hypothesis on any measure: 64.8% of the digits covered by
+   pieces of 4+ (best random set 14.1%, best other recipe 44.0%, best other start 11.0%) and
+   17.4% by pieces of 8+ (0.9%, 10.9%, 0.0%). The p-values are the smallest each test allows:
+   1/1001, 1/828 and 1/89 (11 of the 99 other starts hit an error key, such as ln of a negative
+   number). The closest recipes are `1 tan sin dms` followed by any fifth key, which share three
+   of the four numbers.
+2. **Held: something is left.** On `residual` (3961 digits, 35% of the books) the best model,
+   `ngram-6`, scores 1.06 bits per digit against 2.95 for `ngram-1`. Its most repeated blocks,
+   such as `1451988997` and `0584521765`, are in 13-14 books and not in the four numbers.
+3. **Held.** `real` scores 0.57 (`ngram-9`) and `collage` at best 2.24 (GRU): the order in
+   which the pieces were pasted is far more predictable than random pasting.
 
 ## Generated books
 
@@ -70,5 +142,6 @@ in the last decimals.
 
 ## Automation
 
-Steps are made one pull request at a time by an automated runner that calls `b469 next`. The
+Runs 1 to 1470 were made one pull request at a time by an automated runner that calls
+`b469 next`. Stage 3 and runs 1471 to 1890 were made in a single pull request. The
 code that produces every number is in this repository.

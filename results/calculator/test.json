@@ -1,0 +1,172 @@
+{
+  "hypothesis": {
+    "covered_4": 0.6483,
+    "covered_6": 0.3574,
+    "covered_8": 0.1738,
+    "bits_per_digit": 2.7526
+  },
+  "rivals": {
+    "random": {
+      "n": 1000,
+      "covered_4": {
+        "best": 0.1406,
+        "mean": 0.0429,
+        "at_least_as_good": 0,
+        "p": 0.001
+      },
+      "covered_6": {
+        "best": 0.0241,
+        "mean": 0.0007,
+        "at_least_as_good": 0,
+        "p": 0.001
+      },
+      "covered_8": {
+        "best": 0.0088,
+        "mean": 0.0,
+        "at_least_as_good": 0,
+        "p": 0.001
+      },
+      "bits_per_digit": {
+        "best": 3.8916,
+        "mean": 4.1598,
+        "at_least_as_good": 0,
+        "p": 0.001
+      },
+      "top": [
+        {
+          "label": "random set 322",
+          "covered_8": 0.0088,
+          "bits_per_digit": 4.0939
+        },
+        {
+          "label": "random set 772",
+          "covered_8": 0.0048,
+          "bits_per_digit": 4.031
+        },
+        {
+          "label": "random set 1",
+          "covered_8": 0.0,
+          "bits_per_digit": 4.2085
+        },
+        {
+          "label": "random set 2",
+          "covered_8": 0.0,
+          "bits_per_digit": 4.269
+        },
+        {
+          "label": "random set 3",
+          "covered_8": 0.0,
+          "bits_per_digit": 4.1051
+        }
+      ]
+    },
+    "keys": {
+      "n": 827,
+      "covered_4": {
+        "best": 0.4398,
+        "mean": 0.0977,
+        "at_least_as_good": 0,
+        "p": 0.0012
+      },
+      "covered_6": {
+        "best": 0.239,
+        "mean": 0.0432,
+        "at_least_as_good": 0,
+        "p": 0.0012
+      },
+      "covered_8": {
+        "best": 0.1094,
+        "mean": 0.0183,
+        "at_least_as_good": 0,
+        "p": 0.0012
+      },
+      "bits_per_digit": {
+        "best": 3.1867,
+        "mean": 4.0678,
+        "at_least_as_good": 0,
+        "p": 0.0012
+      },
+      "top": [
+        {
+          "label": "1 tan sin dms tan",
+          "covered_8": 0.1094,
+          "bits_per_digit": 3.2465
+        },
+        {
+          "label": "1 tan sin dms sin",
+          "covered_8": 0.1094,
+          "bits_per_digit": 3.2537
+        },
+        {
+          "label": "1 tan sin dms cos",
+          "covered_8": 0.1094,
+          "bits_per_digit": 3.2869
+        },
+        {
+          "label": "1 tan sin dms dms",
+          "covered_8": 0.1094,
+          "bits_per_digit": 3.2378
+        },
+        {
+          "label": "1 tan sin dms log",
+          "covered_8": 0.1094,
+          "bits_per_digit": 3.2259
+        }
+      ]
+    },
+    "start": {
+      "n": 88,
+      "covered_4": {
+        "best": 0.1097,
+        "mean": 0.0388,
+        "at_least_as_good": 0,
+        "p": 0.0112
+      },
+      "covered_6": {
+        "best": 0.0145,
+        "mean": 0.0007,
+        "at_least_as_good": 0,
+        "p": 0.0112
+      },
+      "covered_8": {
+        "best": 0.0,
+        "mean": 0.0,
+        "at_least_as_good": 0,
+        "p": 0.0112
+      },
+      "bits_per_digit": {
+        "best": 3.9746,
+        "mean": 4.1646,
+        "at_least_as_good": 0,
+        "p": 0.0112
+      },
+      "top": [
+        {
+          "label": "2 tan sin dms ln",
+          "covered_8": 0.0,
+          "bits_per_digit": 4.1663
+        },
+        {
+          "label": "3 tan sin dms ln",
+          "covered_8": 0.0,
+          "bits_per_digit": 4.0152
+        },
+        {
+          "label": "4 tan sin dms ln",
+          "covered_8": 0.0,
+          "bits_per_digit": 4.1842
+        },
+        {
+          "label": "5 tan sin dms ln",
+          "covered_8": 0.0,
+          "bits_per_digit": 4.1923
+        },
+        {
+          "label": "6 tan sin dms ln",
+          "covered_8": 0.0,
+          "bits_per_digit": 4.1205
+        }
+      ]
+    }
+  }
+}
