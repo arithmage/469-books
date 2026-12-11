@@ -41,6 +41,8 @@ repeated blocks is also very predictable. The controls are there to tell these a
 4. **Calculator search.** Looks for the source of the other 35% on the same calculator: millions
    of numbers along chains of keys, hand edits of the four numbers, and short pieces of them,
    each against random controls, with the rules written before the search.
+5. **Assembly.** Cuts each book into calculator pieces and leftover runs, and asks how they are
+   put together: order, inventory, a second vocabulary, position, other endings.
 
 Details: [`docs/method.md`](docs/method.md).
 
@@ -49,9 +51,9 @@ Details: [`docs/method.md`](docs/method.md).
 ```
 data/        fixed inputs: the 70 Hellgate books and the English and German control texts
 library/     read.json: Hellgate books read so far; written.json: books the models wrote
-results/     reading/curve.jsonl, runs/runs.jsonl (append only), calculator/, search/ and SUMMARY.md (generated)
+results/     reading/curve.jsonl, runs/runs.jsonl (append only), calculator/, search/, assembly/ and SUMMARY.md (generated)
 docs/        method.md
-src/b469/    corpus/ (books, controls, calculator, folds), models/ (n-gram, GRU), stages/ (reading, experiments, calculator, search)
+src/b469/    corpus/ (books, controls, calculator, folds), models/ (n-gram, GRU), stages/ (reading, experiments, calculator, search, assembly)
 tests/
 ```
 
@@ -66,6 +68,7 @@ uv run b469 rebuild         # redo every step done so far; the files come out id
 uv run b469 run 341         # redo one experiment and print its score
 uv run b469 calculator      # redo the calculator test (a few minutes)
 uv run --extra search b469 search   # redo the calculator search (about 8 minutes)
+uv run b469 assembly        # redo the assembly tests (a few seconds)
 uv run pytest
 ```
 

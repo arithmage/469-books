@@ -2,7 +2,7 @@
 
 from . import corpus, library
 from .models import CHANCE
-from .paths import CALC_TEST, SEARCH_EDITS, SEARCH_FORWARD, SEARCH_PIECES, SUMMARY
+from .paths import ASSEMBLY, CALC_TEST, SEARCH_EDITS, SEARCH_FORWARD, SEARCH_PIECES, SUMMARY
 
 
 def _reading(curve):
@@ -85,6 +85,24 @@ def _search(forward, edits, pieces):
     return lines
 
 
+def _assembly(a):
+    o, inv, v, pos = a["order"], a["inventory"], a["vocabulary"], a["position"]
+    thirds = ", ".join(f"{x:.1%}" for x in pos["share_by_third"])
+    return ["## Stage 5: how the books are assembled", "",
+            "Rules and predictions in `docs/method.md`, written before the tests.", "",
+            f"Test A: bits per token, unigram {o['books']['order_1']} and bigram "
+            f"{o['books']['order_2']} (gain {o['books']['gain']}); tokens shuffled inside each "
+            f"book: gain {o['control']['gain']}.", "",
+            f"Test B: {inv['tokens']} tokens, {inv['distinct']} distinct "
+            f"({inv['calculator_distinct']} calculator pieces); {inv['distinct_for_90_percent']} "
+            f"cover 90% of the stream; {inv['entropy_bits']} bits per token.", "",
+            f"Test C: {v['share']:.1%} of the uncovered digits in pieces repeated across books "
+            f"(shuffled control: best {v['control']['best']:.1%}, mean {v['control']['mean']:.1%}).",
+            "",
+            f"Test D: calculator share against reading order, rho = {pos['rho_reading_order']}; "
+            f"by third of the book: {thirds}.", ""]
+
+
 def write():
     curve, runs = library.curve(), library.runs()
     lines = ["# Summary", "",
@@ -100,5 +118,7 @@ def write():
     if SEARCH_EDITS.exists() or SEARCH_FORWARD.exists() or SEARCH_PIECES.exists():
         lines += _search(*(library.read_json(f, {}) for f in
                            (SEARCH_FORWARD, SEARCH_EDITS, SEARCH_PIECES)))
+    if ASSEMBLY.exists():
+        lines += _assembly(library.read_json(ASSEMBLY, {}))
     SUMMARY.parent.mkdir(parents=True, exist_ok=True)
     SUMMARY.write_text("\n".join(lines))

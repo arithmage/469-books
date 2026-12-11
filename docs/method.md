@@ -209,6 +209,87 @@ What this leaves: about two thirds of the books are pieces of the four numbers. 
 calculator along short chains of keys, and not hand edits of the four numbers that this test
 can detect. Where they come from is still open.
 
+## Stage 5: how the books are assembled
+
+Stages 3 and 4 ask where the digits come from. Stage 5 asks how they are put together. These
+rules were committed before the tests below were run. Before writing them, one look at the data
+was taken: the tokenization below on all books (1262 calculator pieces, 146 distinct, lengths 4
+to 19, cut points concentrated at a few places of each number), and the book titles, which are
+always the first 10 or 11 digits of the book, so the only metadata left is the reading order.
+
+Terms. Each book is cut into *tokens* from left to right: at each place the longest piece of 4+
+digits found in the four numbers (ties: tan, sin, dms, ln, then the earliest place in the
+number) is a *calculator token*; the digits between two calculator tokens form one *raw token*.
+
+### Test A: is there an order in the tokens? (`b469 assembly`)
+
+The token stream of each book, scored with the 10 folds of stage 2: a unigram and a bigram
+model over tokens (interpolated Witten-Bell, unseen tokens priced at the share of tokens seen
+once in training). Control: the same tokens shuffled inside each book.
+
+### Test B: could the tokens be letters?
+
+If each calculator token stood for a letter, a few dozen tokens would make up almost all of the
+stream. Measured: how many distinct tokens cover 90% of the token occurrences, and the unigram
+entropy in bits per token (English letters: 26 and about 4.2 bits).
+
+### Test C: a second vocabulary
+
+The *repeated pieces* of the rest are the pieces of 4+ digits found in the uncovered stretches
+of at least two books. Measured: the share of uncovered digits inside a repeated piece, scoring
+each stretch on its own. Control: the uncovered digits of each book shuffled and put back into
+stretches of the same lengths (100 seeds).
+
+### Test D: where the calculator is, inside and across books
+
+The calculator share of each book against its place in the reading order (Spearman rank
+correlation), and the calculator share in the first, middle and last third of every book.
+
+### Test E: other tails (descriptive)
+
+For each of the four numbers, every place where a book holds a piece of 10+ of its digits that
+stops before the number ends, and the 6 digits that follow there in the book. Continuations seen
+in 3+ places that differ from the number are listed: they would be other endings of the same
+number, such as those a real calculator with another precision would show.
+
+### Predictions
+
+1. Test A: the bigram scores better than the unigram by 0.5+ bits per token on the books, and
+   by less than 0.1 on the control. The pieces follow each other in a fixed order.
+2. Test B: more than 40 distinct tokens are needed for 90% of the stream, so the tokens are not
+   a plain letter substitution (with this cutting rule).
+3. Test C: repeated pieces cover 60%+ of the uncovered digits, against 10% or less in the
+   control. The rest is also a collage, from a source not found.
+4. Test D: no trend along the reading order (|rho| < 0.3) and no third of the books with a
+   calculator share more than 5 points from the others.
+
+### Results
+
+The numbers are in `results/SUMMARY.md` and `results/assembly/assembly.json`.
+
+1. **Held.** The bigram scores 2.14 bits per token against 7.34 for the unigram, a gain of 5.2
+   bits, while the shuffled tokens lose 0.49. Part of this is the copying of long blocks
+   between books (stage 2, `dedup`). An exploratory check, made after the results, on the tokens
+   of `dedup` still gives a gain of 2.1 bits, so the order is not only whole-block copying.
+2. **Held.** 360 distinct tokens (146 calculator pieces, 214 raw runs), 174 of them for 90% of
+   the stream, and 7.6 bits per token, against 26 and 4.2 for English letters. With this
+   cutting rule the pieces do not behave as a letter substitution. A different cutting rule
+   could still give a smaller alphabet, so this does not rule out every cipher.
+3. **Half held.** Repeated pieces cover 76.2% of the uncovered digits, but the control covers
+   37.3% on average (best 41.6%), not 10%: 4-digit pieces repeat across books often by chance.
+   The excess over the control is large, so the rest looks like a collage too.
+4. **Held.** rho = 0.08 along the reading order; the calculator share is 64.7%, 66.2% and 63.5%
+   in the first, middle and last third of the books.
+
+Test E: the only continuations seen in 3+ places are joins to another piece. For example, ln
+stops after `9118003646` and the book goes on with `889521`, a piece of tan, in 16 places. The
+same holds for the tan variants of stage 4. No number shows another ending, so the data give no
+sign of a calculator with a different precision.
+
+What this leaves: the books are pieces cut from the four numbers and from a second set of
+repeated blocks, pasted in an order that repeats across books. That order is the only part
+that could carry a message, and the tests here cannot say whether it does.
+
 ## Generated books
 
 After each step the trained model writes one book of a length drawn from the Hellgate book

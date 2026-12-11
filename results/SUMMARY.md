@@ -129,3 +129,15 @@ Test A: 11,813,315 numbers shown along chains of keys; 7 of them find uncovered 
 Test B: 1 of 22 blocks within 4 changes of the four numbers (random sets: mean 1.18, p = 0.6873; shuffles: mean 1.43, p = 0.7672).
 
 Test C: 38.3% of the 3961 uncovered digits in 3-digit pieces of the four numbers (random sets: best 35.3%, p = 0.001; shuffles: best 37.9%, p = 0.001).
+
+## Stage 5: how the books are assembled
+
+Rules and predictions in `docs/method.md`, written before the tests.
+
+Test A: bits per token, unigram 7.3446 and bigram 2.1374 (gain 5.2072); tokens shuffled inside each book: gain -0.488.
+
+Test B: 2160 tokens, 360 distinct (146 calculator pieces); 174 cover 90% of the stream; 7.6462 bits per token.
+
+Test C: 76.2% of the uncovered digits in pieces repeated across books (shuffled control: best 41.6%, mean 37.3%).
+
+Test D: calculator share against reading order, rho = 0.0841; by third of the book: 64.7%, 66.2%, 63.5%.
