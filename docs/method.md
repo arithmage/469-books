@@ -183,6 +183,32 @@ row.
 If 2 holds, much of the rest is the four numbers altered on purpose, digit by digit. If 1 fails,
 the passing numbers are a second source and the coverage test of stage 3 is repeated with them.
 
+### Results
+
+The numbers are in `results/SUMMARY.md` and `results/search/`. One prediction held, two did not.
+
+1. **Held.** Of 11,813,315 numbers, 7 find uncovered digits, the best 10, in 9 books. All 7 are
+   variants of the tan number itself (the same leading digits, a different tail), and they find
+   only digits next to it. Among the same number of random numbers, one found 72 digits by
+   chance, so none of the 7 passes. On these chains, the calculator shows no second source.
+2. **Failed.** Once repeats are counted once, the 90 uncovered stretches of 10+ digits are 22
+   blocks, and only 1 lies within 4 changes of the four numbers; random sets give 1.18 on
+   average (p = 0.69). Most blocks are 5 to 6 changes away, which is what chance gives. The
+   prototype's excess of near matches came from counting the same blocks many times. The kind
+   of change could not be measured on one near match.
+3. **Failed.** 38.3% of the uncovered digits sit in 3-digit pieces of the four numbers, more
+   than every random set (best 35.3%) and every shuffle (best 37.9%), p = 0.001. A check made
+   after the results, so only exploratory: the excess sits at the edges of the stretches, next
+   to the calculator pieces. Without the outer 1 to 4 digits of each stretch, it shrinks to
+   p = 0.03 to 0.11 against shuffles. The likely reading is that pieces of the four numbers run
+   on for 1 to 3 digits past where pieces of 4+ can see them, not that the rest is built from
+   short pieces.
+
+What this leaves: about two thirds of the books are pieces of the four numbers. The rest is
+22 blocks, repeated across books, that are not near those numbers, not other numbers of this
+calculator along short chains of keys, and not hand edits of the four numbers that this test
+can detect. Where they come from is still open.
+
 ## Generated books
 
 After each step the trained model writes one book of a length drawn from the Hellgate book

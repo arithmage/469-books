@@ -119,3 +119,13 @@ Share of the 70 books covered by pieces of the four numbers of 1, tan, sin, dms,
 | bits per digit | 2.7526 | 3.8916 (p = 0.0010) | 3.1867 (p = 0.0012) | 3.9746 (p = 0.0112) |
 
 Closest key recipes (covered, 8+): `1 tan sin dms tan` 10.9%; `1 tan sin dms sin` 10.9%; `1 tan sin dms cos` 10.9%; `1 tan sin dms dms` 10.9%; `1 tan sin dms log` 10.9%.
+
+## Stage 4: searching the calculator for the rest
+
+Rules and predictions in `docs/method.md`, written before the search.
+
+Test A: 11,813,315 numbers shown along chains of keys; 7 of them find uncovered digits with a piece of 12+ (the best finds 10). Random control: 11,813,315 random numbers, of which 1 find uncovered digits (the best finds 72). Numbers passing every rule: 0.
+
+Test B: 1 of 22 blocks within 4 changes of the four numbers (random sets: mean 1.18, p = 0.6873; shuffles: mean 1.43, p = 0.7672).
+
+Test C: 38.3% of the 3961 uncovered digits in 3-digit pieces of the four numbers (random sets: best 35.3%, p = 0.001; shuffles: best 37.9%, p = 0.001).

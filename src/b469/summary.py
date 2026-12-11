@@ -2,7 +2,7 @@
 
 from . import corpus, library
 from .models import CHANCE
-from .paths import CALC_TEST, SUMMARY
+from .paths import CALC_TEST, SEARCH_EDITS, SEARCH_FORWARD, SEARCH_PIECES, SUMMARY
 
 
 def _reading(curve):
@@ -62,6 +62,29 @@ def _calculator(test):
     return lines
 
 
+def _search(forward, edits, pieces):
+    lines = ["## Stage 4: searching the calculator for the rest", "",
+             "Rules and predictions in `docs/method.md`, written before the search.", ""]
+    if forward:
+        c = forward["control"]
+        lines += [f"Test A: {forward['numbers']:,} numbers shown along chains of keys; "
+                  f"{forward['distinct_hits']} of them find uncovered digits with a piece of 12+ "
+                  f"(the best finds {forward['top'][0]['uncovered_found'] if forward['top'] else 0}). "
+                  f"Random control: {c['numbers']:,} random numbers, of which {c['hits']} find "
+                  f"uncovered digits (the best finds {c['best']}). Numbers passing every rule: {len(forward['sources'])}.", ""]
+    if edits:
+        r, sh = edits["controls"]["random"], edits["controls"]["shuffled"]
+        lines += [f"Test B: {edits['near']} of {edits['blocks']} blocks within 4 changes of the "
+                  f"four numbers (random sets: mean {r['mean']}, p = {r['p']}; shuffles: mean "
+                  f"{sh['mean']}, p = {sh['p']}).", ""]
+    if pieces:
+        r, sh = pieces["controls"]["random"], pieces["controls"]["shuffled"]
+        lines += [f"Test C: {pieces['share']:.1%} of the {pieces['digits']} uncovered digits in "
+                  f"3-digit pieces of the four numbers (random sets: best {r['best']:.1%}, "
+                  f"p = {r['p']}; shuffles: best {sh['best']:.1%}, p = {sh['p']}).", ""]
+    return lines
+
+
 def write():
     curve, runs = library.curve(), library.runs()
     lines = ["# Summary", "",
@@ -74,5 +97,8 @@ def write():
         lines += _experiments(runs)
     if CALC_TEST.exists():
         lines += _calculator(library.read_json(CALC_TEST, {}))
+    if SEARCH_EDITS.exists() or SEARCH_FORWARD.exists() or SEARCH_PIECES.exists():
+        lines += _search(*(library.read_json(f, {}) for f in
+                           (SEARCH_FORWARD, SEARCH_EDITS, SEARCH_PIECES)))
     SUMMARY.parent.mkdir(parents=True, exist_ok=True)
     SUMMARY.write_text("\n".join(lines))

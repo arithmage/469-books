@@ -1,0 +1,68 @@
+{
+  "numbers": 11813315,
+  "distinct_hits": 7,
+  "top": [
+    {
+      "chain": "1 sinh e^x x^3 tanh tan (deg, 33 digits)",
+      "digits": "174550649282175857651288952196198",
+      "uncovered_found": 10,
+      "odd_books": 7,
+      "even_books": 3,
+      "books": 9
+    },
+    {
+      "chain": "1 tan acos cos log 10^x (deg, 32 digits)",
+      "digits": "17455064928217585765128895219725",
+      "uncovered_found": 2,
+      "odd_books": 0,
+      "even_books": 2,
+      "books": 2
+    },
+    {
+      "chain": "1 cos acos sqrt sqrt tan (deg, 33 digits)",
+      "digits": "174550649282175857651288952197257",
+      "uncovered_found": 2,
+      "odd_books": 0,
+      "even_books": 2,
+      "books": 2
+    },
+    {
+      "chain": "1 tan deg dms e^x ln (deg, 33 digits)",
+      "digits": "214550649282175857651288952197254",
+      "uncovered_found": 2,
+      "odd_books": 0,
+      "even_books": 2,
+      "books": 2
+    },
+    {
+      "chain": "6 x^2 tanh tan (deg, 33 digits)",
+      "digits": "174550649282175857651288952197259",
+      "uncovered_found": 2,
+      "odd_books": 0,
+      "even_books": 2,
+      "books": 2
+    },
+    {
+      "chain": "30 tanh sqrt tan (deg, 32 digits)",
+      "digits": "17455064928217585765128895066851",
+      "uncovered_found": 1,
+      "odd_books": 1,
+      "even_books": 0,
+      "books": 1
+    },
+    {
+      "chain": "30 tanh sqrt tan (deg, 33 digits)",
+      "digits": "174550649282175857651288950668513",
+      "uncovered_found": 1,
+      "odd_books": 1,
+      "even_books": 0,
+      "books": 1
+    }
+  ],
+  "control": {
+    "numbers": 11813315,
+    "hits": 1,
+    "best": 72
+  },
+  "sources": []
+}

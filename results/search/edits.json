@@ -1,0 +1,62 @@
+{
+  "blocks": 22,
+  "near": 1,
+  "distances": [
+    5,
+    5,
+    4,
+    6,
+    5,
+    5,
+    6,
+    5,
+    5,
+    5,
+    6,
+    5,
+    5,
+    6,
+    7,
+    5,
+    5,
+    6,
+    7,
+    5,
+    5,
+    5
+  ],
+  "changes": {
+    "changes": 4,
+    "keypad_neighbours": 0.0,
+    "off_by_one": 0.0
+  },
+  "examples": [
+    {
+      "block": "4519889971",
+      "number": "6512889521",
+      "changes": 4
+    }
+  ],
+  "controls": {
+    "random": {
+      "best": 6,
+      "mean": 1.18,
+      "p": 0.6873,
+      "changes": {
+        "changes": 4627,
+        "keypad_neighbours": 0.3121,
+        "off_by_one": 0.2351
+      }
+    },
+    "shuffled": {
+      "best": 7,
+      "mean": 1.43,
+      "p": 0.7672,
+      "changes": {
+        "changes": 5594,
+        "keypad_neighbours": 0.3139,
+        "off_by_one": 0.2145
+      }
+    }
+  }
+}
