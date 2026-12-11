@@ -1,6 +1,6 @@
-"""The two stages of the project. Each step returns the PR it makes."""
+"""The stages of the project. Each step of stages 1 and 2 returns the PR it makes."""
 
-from . import experiments, reading
+from . import calculator, experiments, reading
 from .. import corpus, library
 
 
@@ -11,4 +11,4 @@ def next_step():
     return experiments.step()
 
 
-__all__ = ["experiments", "next_step", "reading"]
+__all__ = ["calculator", "experiments", "next_step", "reading"]

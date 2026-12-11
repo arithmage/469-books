@@ -17,11 +17,17 @@ GRU_SEEDS = (0, 1, 2)
 
 
 def plan():
-    """Every run, in the order they are done."""
+    """Every run, in the order they are done.
+
+    Runs 1-1470 cover the seven original corpora. The calculator corpora came
+    later and are appended after them, in the same order, so that the earlier
+    run numbers never change.
+    """
     specs = [{"model": "ngram", "order": o} for o in NGRAM_ORDERS]
     specs += [{"model": "gru", "hidden": h, "seed": s} for s in GRU_SEEDS for h in GRU_HIDDEN]
     return [{**spec, "corpus": c, "fold": f}
-            for spec in specs for c in corpus.CORPORA for f in range(corpus.N_FOLDS)]
+            for corpora in (corpus.BASE_CORPORA, corpus.CALC_CORPORA)
+            for spec in specs for c in corpora for f in range(corpus.N_FOLDS)]
 
 
 def split(run):

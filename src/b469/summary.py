@@ -2,7 +2,7 @@
 
 from . import corpus, library
 from .models import CHANCE
-from .paths import SUMMARY
+from .paths import CALC_TEST, SUMMARY
 
 
 def _reading(curve):
@@ -42,6 +42,26 @@ def _experiments(runs):
     return lines + [""]
 
 
+def _calculator(test):
+    hyp = test["hypothesis"]
+    metrics = [("covered_4", "covered, 4+", "%"), ("covered_6", "covered, 6+", "%"),
+               ("covered_8", "covered, 8+", "%"), ("bits_per_digit", "bits per digit", "")]
+    fmt = lambda v, unit: f"{v:.1%}" if unit else f"{v:.4f}"
+    lines = ["## Stage 3: the calculator test", "",
+             "Share of the 70 books covered by pieces of the four numbers of 1, tan, sin, dms, "
+             "ln, and bits per digit of an order-6 n-gram trained only on them, against rivals "
+             "(see `docs/method.md`). Best rival and p-value in each cell.", "",
+             "| | hypothesis | " + " | ".join(
+                 f"{k} ({e['n']})" for k, e in test["rivals"].items()) + " |",
+             "|---|---|" + "---|" * len(test["rivals"])]
+    for m, label, unit in metrics:
+        cells = [f"{fmt(e[m]['best'], unit)} (p = {e[m]['p']:.4f})" for e in test["rivals"].values()]
+        lines.append(f"| {label} | {fmt(hyp[m], unit)} | " + " | ".join(cells) + " |")
+    lines += ["", "Closest key recipes (covered, 8+): " + "; ".join(
+        f"`{r['label']}` {r['covered_8']:.1%}" for r in test["rivals"]["keys"]["top"]) + ".", ""]
+    return lines
+
+
 def write():
     curve, runs = library.curve(), library.runs()
     lines = ["# Summary", "",
@@ -52,5 +72,7 @@ def write():
         lines += _reading(curve)
     if runs:
         lines += _experiments(runs)
+    if CALC_TEST.exists():
+        lines += _calculator(library.read_json(CALC_TEST, {}))
     SUMMARY.parent.mkdir(parents=True, exist_ok=True)
     SUMMARY.write_text("\n".join(lines))

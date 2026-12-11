@@ -1,6 +1,6 @@
 """The corpora every model is compared on.
 
-Every corpus has one text per Hellgate book. All but `dedup` keep the exact
+Every corpus has one text per Hellgate book. All but `dedup` and `residual` keep the exact
 book lengths, so a model sees the same amount of text whichever corpus it
 runs on.
 """
@@ -10,6 +10,7 @@ import unicodedata
 from functools import cache
 
 from ..paths import DATA
+from . import calculator
 from .hellgate import texts
 
 DEDUP_MIN = 40
@@ -25,8 +26,16 @@ DESCRIPTIONS = {
                "a real language in the same alphabet",
     "german": "the same two chapters in German (ae, oe, ue, ss for the umlauts and eszett), "
               "written the same way: a second real language",
+    "residual": "the Hellgate books minus every digit inside a piece of 4+ digits found in "
+                "the four calculator numbers (1, tan, sin, dms, ln): what the calculator "
+                "does not explain",
+    "collage": "the Hellgate books with every calculator piece swapped for a random piece "
+               "of the same numbers: the calculator digits without the choice and order "
+               "of the pieces",
 }
 CORPORA = tuple(DESCRIPTIONS)
+BASE_CORPORA = CORPORA[:7]  # stage 2, runs 1-1470
+CALC_CORPORA = CORPORA[7:]  # stage 2, runs 1471 on: the calculator hypothesis
 
 
 def _rng(name):
@@ -97,6 +106,8 @@ _BUILDERS = {
     "dedup": _dedup,
     "english": lambda: _language("alice-chapter-1-2.txt"),
     "german": lambda: _language("alice-german-chapter-1-2.txt"),
+    "residual": lambda: calculator.residual(),
+    "collage": lambda: calculator.collage(),
 }
 
 
